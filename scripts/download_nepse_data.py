@@ -870,6 +870,71 @@ def update_news() -> None:
 # ── Orchestrator ──────────────────────────────────────────────────────────────
 
 
+def write_extension_manifest(backup_days: int = 5) -> None:
+    """Write a compact extension_data/manifest.json index for nepse-extension."""
+    fs_dates = sorted(
+        p.stem.replace("floorsheet_", "")
+        for p in (ROOT_DIR / "floorsheet").glob("floorsheet_*.csv")
+        if re.fullmatch(r"floorsheet_\d{4}-\d{2}-\d{2}", p.stem)
+    )
+    unadj_files = sorted((ROOT_DIR / "ohlc_unadjusted_stock").glob("unadj_*.csv"))
+    snap_files = sorted((ROOT_DIR / "market_snapshot").glob("snapshot_*.csv"))
+    idx_files = sorted((ROOT_DIR / "ohlc_index").glob("index_*.csv"))
+
+    latest_fs = fs_dates[-1] if fs_dates else ""
+    latest_unadj = unadj_files[-1].stem.replace("unadj_", "") if unadj_files else ""
+    latest_snap = snap_files[-1].stem.replace("snapshot_", "") if snap_files else ""
+    latest_idx = idx_files[-1].stem.replace("index_", "") if idx_files else ""
+
+    data_body = {
+        "repo": "simple1314z/nepse-auto-data",
+        "branch": "main",
+        "latestFloorsheetDate": latest_fs,
+        "latestStockDate": latest_snap or latest_unadj,
+        "latestIndexDate": latest_idx,
+        "firstFloorsheetDate": fs_dates[0] if fs_dates else "",
+        "totalFloorsheetDays": len(fs_dates),
+        "recentFloorsheetDates": list(reversed(fs_dates[-90:])),
+        "allFloorsheetDates": fs_dates,
+        "paths": {
+            "symbols": "meta/symbols.json",
+            "symbolsCsv": "meta/symbols.csv",
+            "brokersCsv": "meta/brokers.csv",
+            "marketSnapshotLatest": "market_snapshot/latest.json",
+            "marketSnapshotCsv": f"market_snapshot/snapshot_{latest_snap}.csv" if latest_snap else "",
+            "ohlcUnadjustedCsv": f"ohlc_unadjusted_stock/unadj_{latest_unadj}.csv" if latest_unadj else "",
+            "ohlcIndexCsv": f"ohlc_index/index_{latest_idx}.csv" if latest_idx else "",
+            "fundamentalsLatest": "fundamentals/fundamentals_latest.json",
+            "fundamentalsCsv": "fundamentals/fundamentals_latest.csv",
+            "newsLatest": "news/latest_news.json",
+            "backup5d": f"extension_data/nepse_extension_backup_latest_{backup_days}d.json",
+            "floorsheetPattern": "floorsheet/floorsheet_{DATE}.csv",
+            "stockHistoryPattern": "history/stocks/{SYMBOL}.csv",
+            "indexHistoryPattern": "history/indices/{ID}.csv",
+        },
+    }
+    payload = {
+        "updatedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+        "data": data_body,
+    }
+    # Keep top-level fields easily accessible alongside `data` for simple consumers
+    manifest_out = {
+        "updatedAt": payload["updatedAt"],
+        **data_body,
+    }
+    manifest_path = ROOT_DIR / "extension_data" / "manifest.json"
+    if manifest_path.exists():
+        try:
+            existing = json.loads(manifest_path.read_text(encoding="utf-8"))
+            existing_body = {k: v for k, v in existing.items() if k != "updatedAt"}
+            if existing_body == data_body:
+                return
+        except Exception:
+            pass
+    write_json(manifest_path, manifest_out, pretty=False)
+    log.info("Updated extension_data/manifest.json (latestFloorsheetDate=%s, total=%d)", latest_fs, len(fs_dates))
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Download daily NEPSE data & extension datasets.")
     parser.add_argument("--date", type=str, default="", help="Override trading date (YYYY-MM-DD) for floorsheet.")
@@ -910,6 +975,7 @@ def main() -> None:
         payload = build_backup(ROOT_DIR / "floorsheet", backup_out, days=args.backup_days, include_raw=False)
         log.info("Updated %s (%s)", backup_out.name, payload["counts"])
 
+    write_extension_manifest(backup_days=args.backup_days)
     log.info("NEPSE sync finished cleanly.")
 
 
