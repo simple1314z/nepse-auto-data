@@ -24,6 +24,11 @@ The workflow `.github/workflows/daily_nepse_sync.yml` runs automatically on GitH
 - **Manual run:** Actions tab → **Auto Download NEPSE Data** → **Run workflow**
 - **Holidays:** Skips automatically without empty commits when market is closed.
 
+## Local Sync Helpers (Windows)
+
+- **Get latest cloud data from GitHub -> PC:** Double-click `Get_Data_From_GitHub.bat` (or run `powershell -File scripts/sync_from_github.ps1`). Pulls any new daily datasets committed by GitHub Actions, including `extension_data/nepse_extension_backup_latest_5d.json` for `Restore Backup` in `nepse-extension`.
+- **Download locally & send PC -> GitHub:** Double-click `Download_And_Send_To_GitHub.bat` (or run `powershell -File scripts/download_and_send_to_github.ps1`). Downloads latest NEPSE data locally, skips unchanged/holiday runs, and pushes updates to `origin/main`.
+
 ## Local CLI Usage
 
 ```bash

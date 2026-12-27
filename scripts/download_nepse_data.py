@@ -86,6 +86,19 @@ def write_json(path: Path, payload: Any, pretty: bool = True) -> None:
             json.dump(payload, f, separators=(",", ":"), ensure_ascii=False)
 
 
+def write_json_if_changed(path: Path, payload: dict[str, Any], data_key: str, pretty: bool = True) -> bool:
+    """Write JSON only when the semantic data under `data_key` changed (avoids timestamp churn)."""
+    if path.exists():
+        try:
+            existing = json.loads(path.read_text(encoding="utf-8"))
+            if isinstance(existing, dict) and existing.get(data_key) == payload.get(data_key):
+                return False
+        except Exception:
+            pass
+    write_json(path, payload, pretty=pretty)
+    return True
+
+
 # ── 1. Live Snapshot & Symbols ────────────────────────────────────────────────
 
 
@@ -200,9 +213,10 @@ def update_symbols_and_brokers(np_stocks: list[dict[str, Any]]) -> list[dict[str
         ["symbol", "name", "sectorId", "sectorName", "sectorIndexSymbol"],
         symbols_sorted,
     )
-    write_json(
+    write_json_if_changed(
         ROOT_DIR / "meta" / "symbols.json",
         {"updatedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"), "items": symbols_sorted},
+        data_key="items",
     )
 
     broker_rows = [
@@ -790,13 +804,14 @@ def update_fundamentals(symbols: list[str], max_workers: int = 10) -> None:
         "latestBonusFy",
     ]
     write_csv(ROOT_DIR / "fundamentals" / "fundamentals_latest.csv", fields, results)
-    write_json(
+    write_json_if_changed(
         ROOT_DIR / "fundamentals" / "fundamentals_latest.json",
         {
             "updatedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
             "count": len(results),
             "bySymbol": {r["symbol"]: r for r in results},
         },
+        data_key="bySymbol",
     )
     log.info("Saved fundamentals for %d symbols.", len(results))
 
@@ -839,7 +854,7 @@ def update_news() -> None:
             log.warning("ShareSansar %s failed: %s", kind, exc)
 
     if items:
-        write_json(
+        write_json_if_changed(
             ROOT_DIR / "news" / "latest_news.json",
             {
                 "source": "sharesansar.com",
@@ -847,6 +862,7 @@ def update_news() -> None:
                 "count": len(items),
                 "items": items,
             },
+            data_key="items",
         )
         log.info("Saved %d news/announcement items.", len(items))
 

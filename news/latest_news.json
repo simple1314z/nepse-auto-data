@@ -1,11 +1,17 @@
 {
   "source": "sharesansar.com",
-  "updatedAt": "2026-12-27T03:45:13.348677Z",
+  "updatedAt": "2026-12-27T05:19:59.577466Z",
   "count": 20,
   "items": [
     {
-      "title": "Nepal Life Insurance Company Introduces Funeral Expense Rider for Policyholders",
+      "title": "NRNs to Get Online Facility for Driving License Application and Renewal",
       "url": "https://www.sharesansar.com/newsdetail/watch-live-video-of-nepal-investment-summit-2019-2nd-day",
+      "kind": "announcement",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Nepal Life Insurance Company Introduces Funeral Expense Rider for Policyholders",
+      "url": "https://www.sharesansar.com/newsdetail/nepal-life-insurance-company-introduces-funeral-expense-rider-for-policyholders-2026-12-24",
       "kind": "announcement",
       "sentiment": "NEUTRAL"
     },
@@ -58,14 +64,14 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "CG Electronics Launches LG’s 2026 AI TV Lineup in Nepal",
-      "url": "https://www.sharesansar.com/newsdetail/cg-electronics-launches-lgs-2026-ai-tv-lineup-in-nepal-2026-12-23",
-      "kind": "announcement",
+      "title": "NRNs to Get Online Facility for Driving License Application and Renewal",
+      "url": "https://www.sharesansar.com/newsdetail/watch-live-video-of-nepal-investment-summit-2019-2nd-day",
+      "kind": "news",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "Nepal Life Insurance Company Introduces Funeral Expense Rider for Policyholders",
-      "url": "https://www.sharesansar.com/newsdetail/watch-live-video-of-nepal-investment-summit-2019-2nd-day",
+      "url": "https://www.sharesansar.com/newsdetail/nepal-life-insurance-company-introduces-funeral-expense-rider-for-policyholders-2026-12-24",
       "kind": "news",
       "sentiment": "NEUTRAL"
     },
@@ -114,12 +120,6 @@
     {
       "title": "MetLife Foundation and Habitat for Humanity Nepal Support Rebuilding of Flood- Affected Homes in Kavrepalanchok",
       "url": "https://www.sharesansar.com/newsdetail/metlife-foundation-and-habitat-for-humanity-nepal-support-rebuilding-of-flood-affected-homes-in-kavrepalanchok-2026-12-23",
-      "kind": "news",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "CG Electronics Launches LG’s 2026 AI TV Lineup in Nepal",
-      "url": "https://www.sharesansar.com/newsdetail/cg-electronics-launches-lgs-2026-ai-tv-lineup-in-nepal-2026-12-23",
       "kind": "news",
       "sentiment": "NEUTRAL"
     }

@@ -20,7 +20,16 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
-from nepse_common import NEPSE_BROKERS, normalize_broker_id, parse_number, sanitize_symbol
+from nepse_common import NEPSE_BROKERS, NPT_TZ, normalize_broker_id, parse_number, sanitize_symbol
+
+
+def deterministic_day_ms(date_str: str) -> int:
+    """Return a deterministic epoch-ms timestamp (15:15 NPT) for a trading date."""
+    try:
+        dt = datetime.strptime(date_str[:10], "%Y-%m-%d").replace(hour=15, minute=15, tzinfo=NPT_TZ)
+        return int(dt.timestamp() * 1000)
+    except ValueError:
+        return int(datetime.now(timezone.utc).timestamp() * 1000)
 
 
 def aggregate_floorsheet_csv(csv_path: Path, filter_symbols: set[str] | None = None, include_raw: bool = False) -> dict[str, Any]:
@@ -63,7 +72,7 @@ def aggregate_floorsheet_csv(csv_path: Path, filter_symbols: set[str] | None = N
             if seller != buyer:
                 broker_trades[seller].append(rec)
 
-    now_ms = int(datetime.now(timezone.utc).timestamp() * 1000)
+    now_ms = deterministic_day_ms(fallback_date)
     daily_meta: list[dict[str, Any]] = []
     daily_summaries: list[dict[str, Any]] = []
 
@@ -354,6 +363,23 @@ def build_backup(
     }
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
+    if out_path.exists():
+        try:
+            existing = json.loads(out_path.read_text(encoding="utf-8"))
+            if (
+                existing.get("schema") == payload["schema"]
+                and existing.get("filterSymbol") == payload["filterSymbol"]
+                and existing.get("counts") == payload["counts"]
+                and existing.get("daily_meta") == payload["daily_meta"]
+                and existing.get("broker_daily_meta") == payload["broker_daily_meta"]
+                and existing.get("daily_summaries") == payload["daily_summaries"]
+                and existing.get("broker_daily_stocks") == payload["broker_daily_stocks"]
+                and existing.get("raw_trades") == payload["raw_trades"]
+            ):
+                return existing
+        except Exception:
+            pass
+
     with out_path.open("w", encoding="utf-8") as f:
         json.dump(payload, f, separators=(",", ":"))
     return payload
