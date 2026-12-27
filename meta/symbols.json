@@ -1,0 +1,5675 @@
+{
+  "updatedAt": "2026-12-27T03:44:30.023066Z",
+  "items": [
+    {
+      "symbol": "10NICD208586",
+      "name": "10% NIC Asia Debenture 2085/86",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "8NIB2078",
+      "name": "8% NIB Debenture 2078",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "9",
+      "name": "Nepal Rastra Bank Nagarik Bachatpatra 2082 Ka",
+      "sectorId": 0,
+      "sectorName": "Government Bond",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "9CCBL87",
+      "name": "9% Century Debenture 2087",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "9CSB82",
+      "name": "9% Citizen Saving Bond 2082",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "9JBBB87",
+      "name": "Jyoti Bikash Bank Bond 2087",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "ACEDPO",
+      "name": "Ace Development Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "ACLBSL",
+      "name": "Aarambha Chautari Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "ACLBSLP",
+      "name": "Aarambha Chautari Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "ADBL",
+      "name": "Agriculture Development Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "ADBLB",
+      "name": "4% Agricultural Bond",
+      "sectorId": 0,
+      "sectorName": "Others",
+      "sectorIndexSymbol": "Others Index"
+    },
+    {
+      "symbol": "ADBLB86",
+      "name": "Agricultural Bond (8 Year)",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "ADBLB87",
+      "name": "Agricultural Bond (9 Year)",
+      "sectorId": 0,
+      "sectorName": "Others",
+      "sectorIndexSymbol": "Others Index"
+    },
+    {
+      "symbol": "ADBLD83",
+      "name": "10.35% Agricultural Bank Debenture 2083",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "ADLB",
+      "name": "Adarsha Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "AEL",
+      "name": "Aashutosh Energy Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "AHL",
+      "name": "Asian Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "AHPC",
+      "name": "Arun Valley Hydropower Development Co. Ltd.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "AIL",
+      "name": "Ajod Insurance Limited",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "AKBSL",
+      "name": "ADHIKHOLA LAGHUBITTA BITTIYA SANSTHA LIMITED",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "AKJCL",
+      "name": "Ankhu Khola Jalvidhyut Company Ltd",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "AKPL",
+      "name": "Arun Kabeli Power Ltd.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "ALBSL",
+      "name": "Asha Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "ALBSLP",
+      "name": "Asha Laghubitta Bittiya Sanstha Ltd Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "ALDBLP",
+      "name": "Alpine Development Bank Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "ALICL",
+      "name": "Asian Life Insurance Co. Limited",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "ALICLP",
+      "name": "Asian Life Insurance Co. Ltd Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "ANLB",
+      "name": "Aatmanirbhar Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "ANLBP",
+      "name": "Aatmanirbhar Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "APEXPO",
+      "name": "Apex Development Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "APHL",
+      "name": "Appolo Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "API",
+      "name": "Api Power Company Ltd.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "ARDBLPL",
+      "name": "Araniko Development Bank Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "AVYAN",
+      "name": "Aviyan Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "AVYANP",
+      "name": "Aviyan Laghubitta Bittiya Sanstha Limited Promotor Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "BANDIPUR",
+      "name": "Bandipur Cablecar and Tourism Limited",
+      "sectorId": 4,
+      "sectorName": "Hotels & Tourism",
+      "sectorIndexSymbol": "Hotels And Tourism"
+    },
+    {
+      "symbol": "BANKING",
+      "name": "Banking",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "BANKINGIND",
+      "name": "Banking",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "BARUN",
+      "name": "Barun Hydropower Co. Ltd.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "BBBLNP",
+      "name": "Bagheshwori Development Bank Limited",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "BBC",
+      "name": "Bishal Bazar Company Limited",
+      "sectorId": 12,
+      "sectorName": "Tradings",
+      "sectorIndexSymbol": "Trading Index"
+    },
+    {
+      "symbol": "BEDC",
+      "name": "Bhugol Energy Development Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "BENH",
+      "name": "Beni Hydropower Project Ltd.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "BFC",
+      "name": "Best Finance Company Ltd.",
+      "sectorId": 3,
+      "sectorName": "Finance",
+      "sectorIndexSymbol": "Finance Index"
+    },
+    {
+      "symbol": "BFCLPO",
+      "name": "Bhaktapur Finance Co. Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "BFCPO",
+      "name": "Best Finance Company Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "BGDBLP",
+      "name": "Bagmati Development Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "BGWT",
+      "name": "Bhagawati Hydropower Development Company Ltd.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "BHCL",
+      "name": "Bikash Hydropower Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "BHDC",
+      "name": "Bindyabasini Hydropower Development Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "BHL",
+      "name": "Balephi Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "BHPL",
+      "name": "Barahi Hydropower Public Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "BJHL",
+      "name": "Bhujung Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "BLDBLP",
+      "name": "Biratlaxmi Bikas Bank Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "BNHC",
+      "name": "Buddhabhumi Nepal Hydropower Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "BNL",
+      "name": "Bottlers Nepal (Balaju) Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "BNT",
+      "name": "Bottlers Nepal (Terai) Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "BOKD2079",
+      "name": "8% BOK Debenture 2079",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "BOKD2086",
+      "name": "8.5% Bank of Kathmadu Limited 2086",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "BOKD86",
+      "name": "8.5% BOK Debenture 2086",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "BOKD86KA",
+      "name": "BOK Debenture 2086 \"KA\"",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "BOKL",
+      "name": "Bank of Kathmandu Ltd.",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "BPCL",
+      "name": "Butwal Power Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "BPW",
+      "name": "BPW LAghubitta Bittya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "BPWP",
+      "name": "BPW Laghubitta Bittiya Sanstha Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "BUDBLP",
+      "name": "Business Universal Development Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "BUNGAL",
+      "name": "Bungal Hydro Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "C30MF",
+      "name": "Citizens Super 30 Mutual Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "CBBL",
+      "name": "Chhimek Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "CBBLPO",
+      "name": "Chhimek Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "CBL",
+      "name": "Civil Bank Ltd",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "CBLD88",
+      "name": "Civil Bank Debenture 2088",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "CCBD88",
+      "name": "Century Debenture 2088",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "CCBL",
+      "name": "Century Commercial Bank Ltd.",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "CEDBLP",
+      "name": "Clean Energy Development Bank Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "CFCL",
+      "name": "Central Finance Co. Ltd.",
+      "sectorId": 3,
+      "sectorName": "Finance",
+      "sectorIndexSymbol": "Finance Index"
+    },
+    {
+      "symbol": "CFCLPO",
+      "name": "Central Finance Company Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "CGH",
+      "name": "Chandragiri Hills Limited",
+      "sectorId": 4,
+      "sectorName": "Hotels & Tourism",
+      "sectorIndexSymbol": "Hotels And Tourism"
+    },
+    {
+      "symbol": "CHCL",
+      "name": "Chilime Hydropower Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "CHDC",
+      "name": "CEDB Holdings Limited",
+      "sectorId": 6,
+      "sectorName": "Investment",
+      "sectorIndexSymbol": "Investment"
+    },
+    {
+      "symbol": "CHL",
+      "name": "Chhyangdi Hydropower Ltd.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "CIT",
+      "name": "Citizen Investment Trust",
+      "sectorId": 6,
+      "sectorName": "Investment",
+      "sectorIndexSymbol": "Investment"
+    },
+    {
+      "symbol": "CITPO",
+      "name": "Citizen Investment Trust Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "CITY",
+      "name": "City Hotel Limited",
+      "sectorId": 4,
+      "sectorName": "Hotels & Tourism",
+      "sectorIndexSymbol": "Hotels And Tourism"
+    },
+    {
+      "symbol": "CIZBD86",
+      "name": "10.25% Citizens Bank Debenture 2086",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "CIZBD90",
+      "name": "10% Citizens Bank Debenture 2090",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "CKHL",
+      "name": "Chirkhwa Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "CLI",
+      "name": "Citizen Life Insurance Company Limited",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "CLIP",
+      "name": "Citizen Life Insurance Company Limited Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "CMF1",
+      "name": "Citizens Mutual Fund -1",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "CMF2",
+      "name": "CITIZENS MUTUAL FUND 2",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "CNDBLP",
+      "name": "Country Development Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "CORBL",
+      "name": "Corporate Development Bank Limited",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "CORBLP",
+      "name": "Corporate Development Bank Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "CORBLPO",
+      "name": "Corporate Development Bank Ltd. Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "CREST",
+      "name": "Crest Micro Life Insurance Ltd.",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "CRESTP",
+      "name": "Crest Micro Life Insurance Limited Promoter share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "CS50",
+      "name": "Citizens Super 50",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "CSB2084",
+      "name": "11.50% Citizens Saving Bond 2084 'Ka'",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "CSBY",
+      "name": "Citizens Sadabahar Yojana",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "CSDBLP",
+      "name": "Cosmos Development Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "CSY",
+      "name": "Citizens Santulit Yojana",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "CYCL",
+      "name": "CYC Nepal Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "CYCLP",
+      "name": "CYC Nepal Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "CZBIL",
+      "name": "Citizen Bank International Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "CZBILP",
+      "name": "Citizens Bank Internatioal Limited Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "CZBILPO",
+      "name": "Citizens Bank International Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "DDBL",
+      "name": "Deprosc Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "DDBLPO",
+      "name": "Deprosc LaghuBitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "DEBENTURE",
+      "name": "Debenture",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "DEVBANK",
+      "name": "Dev Banks",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "DEVBANKIND",
+      "name": "Dev Banks",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "DHEL",
+      "name": "Daramkhola Hydro Energy Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "DHPL",
+      "name": "Dibyashwori Hydropower Ltd.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "DLBS",
+      "name": "Dhaulagiri Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "DOLTI",
+      "name": "Dolti Power Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "DORDI",
+      "name": "Dordi Khola Jal Bidyut Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "EBL",
+      "name": "Everest Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "EBLB2079",
+      "name": "Everest Bank Limited--2079",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "EBLD2078",
+      "name": "8% EBL Debenture 2078",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "EBLD85",
+      "name": "10.50% Everest Bank Limited Debenture 2085",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "EBLD86",
+      "name": "8.5% of Everest Bank Limited Debenture 2086",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "EBLD91",
+      "name": "Everest Bank Limited Rinpatra 2091",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "EBLE89",
+      "name": "Everest Bank Limited Urja Rinpatra 2089",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "EBLEB89",
+      "name": "Everest Bank Limited Energy Bond, 2089",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "EBLPO",
+      "name": "Everest Bank Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "ECL",
+      "name": "Everest Colour Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "EDBL",
+      "name": "Excel Development Bank Ltd.",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "EDBLPO",
+      "name": "Excel Development Bank Ltd. Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "EFLPO",
+      "name": "Everest Finance Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "EHPL",
+      "name": "Eastern Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "EIC",
+      "name": "Everest Insurance Co. Ltd.",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "EKBLPO",
+      "name": "Ekata Bikas Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "ELIS",
+      "name": "NIC Asia Equity Linked Investment Scheme",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "ENL",
+      "name": "Emerging Nepal Limited",
+      "sectorId": 6,
+      "sectorName": "Investment",
+      "sectorIndexSymbol": "Investment"
+    },
+    {
+      "symbol": "ENLP",
+      "name": "Emerging nepal limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "FINANCE",
+      "name": "Finance",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "FINANCEIND",
+      "name": "Finance",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "FLOATIND",
+      "name": "Float",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "FMDBL",
+      "name": "First Micro Finance Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "FMDBLP",
+      "name": "First Micro Finance Laghubitta Bittiya Sanstha Ltd. Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "FOWAD",
+      "name": "Forward Microfinance Laghubitta Bittiya Sanstha Ltd.",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "FOWADP",
+      "name": "Forward Community Microfinance Bittiya Sanstha Ltd Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GABLPO",
+      "name": "Gaumukhee Bikas Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GASY",
+      "name": "Garima Subarna Yojana",
+      "sectorId": 0,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "GBBD85",
+      "name": "Garima Debenture, 2085",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GBBL",
+      "name": "Garima Bikas Bank Limited",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "GBBLPO",
+      "name": "Garima Bikas Bank Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GBD80",
+      "name": "10.25% Global IME Bank Limited Debenture 2080/81",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GBD8081",
+      "name": "0.25% Global IME Bank Limited Debenture 2080/81",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GBILD84",
+      "name": "Global IME Bank Debenture 2084/85",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GBILD8485",
+      "name": "11.25% Global IME Bank Debenture 2084/85",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GBILD86",
+      "name": "8.5% Global IME Bank Limited Debenture 2086/87",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GBILD8687",
+      "name": "Global IME Bank Limited Debenture 2086/87",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GBIME",
+      "name": "Global IME Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "GBIMEB2076",
+      "name": "Global IME Bank -2076",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GBIMEP",
+      "name": "Global IME Bank Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GBIMESY2",
+      "name": "Global IME Samunnat Yojana - II",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "GBLBS",
+      "name": "Grameen Bikas Laghubitta Bittiya Sanstha Ltd.",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "GBLBSP",
+      "name": "Grameen Bikas Lagubitta Bittiya Sanstha Limited (Promoter Share)",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GCIL",
+      "name": "Ghorahi Cement Industry Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "GFCL",
+      "name": "Goodwill Finance Co. Ltd.",
+      "sectorId": 3,
+      "sectorName": "Finance",
+      "sectorIndexSymbol": "Finance Index"
+    },
+    {
+      "symbol": "GFCLPO",
+      "name": "Goodwill Finance Company Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GGBSL",
+      "name": "Ghodighoda Laghubitta Bittiya Sanstha Ltd.",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "GHL",
+      "name": "Ghalemdi Hydro Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "GIBF1",
+      "name": "Global IME Balanced Fund-1",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "GIC",
+      "name": "General Insurance Company Nepal Ltd",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "GILB",
+      "name": "Global IME Laghubitta Bittiya Sanstha Ltd.",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "GILBPO",
+      "name": "Global IME Laghubitta Bittiya Sanstha Ltd. Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GIMES1",
+      "name": "Global IME Samunnat Scheme-1",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "GLBSL",
+      "name": "Gurans Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "GLBSLP",
+      "name": "Gurans Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Others",
+      "sectorIndexSymbol": "Others Index"
+    },
+    {
+      "symbol": "GLH",
+      "name": "Greenlife Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "GLICL",
+      "name": "Gurans Life Insurance Company Ltd.",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "GLICLP",
+      "name": "Gurans Life Insurance Company Ltd. Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GMFBS",
+      "name": "Ganapati Microfinance Bittiya Sanstha Ltd",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "GMFBSP",
+      "name": "Ganapati Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GMFIL",
+      "name": "Guheshowori Merchant Bank & Finance Co. Ltd.",
+      "sectorId": 3,
+      "sectorName": "Finance",
+      "sectorIndexSymbol": "Finance Index"
+    },
+    {
+      "symbol": "GMFILP",
+      "name": "Guheyshwori Merchant & Finance Ltd. Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GMFILPO",
+      "name": "Guheswori Merchant Banking & Finance Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GMLI",
+      "name": "Guardian Micro-Life Insurance Limited",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "GRANDP",
+      "name": "Grand Bank Nepal Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GRDBL",
+      "name": "Green Development Bank Ltd.",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "GRDBLP",
+      "name": "Green Development Bank Ltd. Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GSY",
+      "name": "Garima Samriddhi Yojana",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "GSYA",
+      "name": "Garima Subarna Yojana",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "GUFL",
+      "name": "Gurkhas Finance Ltd.",
+      "sectorId": 3,
+      "sectorName": "Finance",
+      "sectorIndexSymbol": "Finance Index"
+    },
+    {
+      "symbol": "GUFLPO",
+      "name": "Gurkhas Finance Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "GVL",
+      "name": "Green Ventures Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "GWFD83",
+      "name": "12% Goodwill finance Debenture 2083",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "H8020",
+      "name": "Himalayan 80-20",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "HAMAPO",
+      "name": "Hama Merchant & Finance Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "HATHPO",
+      "name": "Hathway Finance Company Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "HATHY",
+      "name": "Hathway Investment Nepal Limited",
+      "sectorId": 6,
+      "sectorName": "Investment",
+      "sectorIndexSymbol": "Investment"
+    },
+    {
+      "symbol": "HBL",
+      "name": "Himalayan Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "HBLB86",
+      "name": "Himalayan Bank Limited Bond, 2086",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "HBLD83",
+      "name": "10% Himalayan Bank Ltd. Debenture 2083",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "HBLD86",
+      "name": "Himalayan Bank Limited Bond, 2086",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "HBLPO",
+      "name": "Himalayan Bank Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "HDHPC",
+      "name": "Himal Dolakha Hydropower Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "HDL",
+      "name": "Himalayan Distillery Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "HEI",
+      "name": "Himalayan Everest Insurance Limited",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "HEIP",
+      "name": "Himalayan Everest Insurance Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "HFIN",
+      "name": "Hotel Forest Inn Limited",
+      "sectorId": 4,
+      "sectorName": "Hotels & Tourism",
+      "sectorIndexSymbol": "Hotels And Tourism"
+    },
+    {
+      "symbol": "HGI",
+      "name": "Himalayan General Insurance Co. Ltd",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "HHL",
+      "name": "Himalayan Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "HIDCL",
+      "name": "Hydorelectricity Investment and Development Company Ltd",
+      "sectorId": 6,
+      "sectorName": "Investment",
+      "sectorIndexSymbol": "Investment"
+    },
+    {
+      "symbol": "HIDCLP",
+      "name": "Hydroelectricity Investment and Development Company Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "HIMHL",
+      "name": "Him Parbat Hydro Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "HIMSTAR",
+      "name": "Him Star Urja Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "HLBSL",
+      "name": "Himalayan Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "HLBSLP",
+      "name": "Himalayan Laghubitta Bittiya Sanstha Promoter",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "HLI",
+      "name": "Himalayan Life Insurance Limited",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "HLICF",
+      "name": "HLI Large Cap Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "HLIPO",
+      "name": "Himalayan Life Insurance Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "HOTELIND",
+      "name": "Hotels",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "HOTELS",
+      "name": "Hotels",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "HPPL",
+      "name": "Himalayan Power Partner Ltd.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "HRL",
+      "name": "Himalayan Reinsurance Limited",
+      "sectorId": 11,
+      "sectorName": "Others",
+      "sectorIndexSymbol": "Others Index"
+    },
+    {
+      "symbol": "HRLP",
+      "name": "Himalayan Reinsurance Limited Promoter",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "HURJA",
+      "name": "Himalaya Urja Bikas Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "HYDRO",
+      "name": "Hydropower",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "HYDROPOWIND",
+      "name": "Hydro",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "ICFC",
+      "name": "ICFC Finance Limited",
+      "sectorId": 3,
+      "sectorName": "Finance",
+      "sectorIndexSymbol": "Finance Index"
+    },
+    {
+      "symbol": "ICFCD83",
+      "name": "12% ICFC Finance Limited Debenture 2083",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "ICFCD88",
+      "name": "9% ICFC Finance Limited Debenture-2088",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "ICFCD89",
+      "name": "8% ICFC Finance Limited Debenture 2089",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "ICFCPO",
+      "name": "ICFC Finance Limited Promotor Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "IDBLPO",
+      "name": "Infrastructure Development Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "IGI",
+      "name": "IGI Prudential Insurance Company Limited",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "IGIL",
+      "name": "IME General Insurance Company",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "IGIPO",
+      "name": "IGI Prudential insurance Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "IHL",
+      "name": "Ingwa Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "ILBS",
+      "name": "Infinity Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "ILBSP",
+      "name": "Infinity Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "ILI",
+      "name": "IME Life Insurance Company Limited",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "ILIP",
+      "name": "IME Life Insurance Company Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "INDBLP",
+      "name": "International Development Bank Ltd Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "INDBPO",
+      "name": "Innovative Development Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "INVESTMENT",
+      "name": "Investment",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "INVIDX",
+      "name": "Investment",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "JALPA",
+      "name": "Jalpa Samudayik Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "JALPAP",
+      "name": "Jalpa Samudayik Laghubitta Sanstha Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "JBBD87",
+      "name": "Jyoti Bikash Bank Bond 2087",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "JBBL",
+      "name": "Jyoti Bikas Bank Limited",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "JBBLPO",
+      "name": "Jyoti Bikash Bank Ltd. Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "JBLB",
+      "name": "Jeevan Bikas Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "JBLBP",
+      "name": "Jeevan Bikas Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "JFL",
+      "name": "Janaki Finance Ltd.",
+      "sectorId": 3,
+      "sectorName": "Finance",
+      "sectorIndexSymbol": "Finance Index"
+    },
+    {
+      "symbol": "JFLPO",
+      "name": "Janaki Finance Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "JHAPA",
+      "name": "Jhapa Energy Limited",
+      "sectorId": 11,
+      "sectorName": "Others",
+      "sectorIndexSymbol": "Others Index"
+    },
+    {
+      "symbol": "JHBLPO",
+      "name": "Jhimruk Bikas Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "JLI",
+      "name": "Jyoti Life Insurance Ltd",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "JOSHI",
+      "name": "Joshi Hydropower Development Company Ltd",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "JSLBB",
+      "name": "Janautthan Samudayic Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "JSLBBP",
+      "name": "Janautthan Samudayic Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "KAFILPO",
+      "name": "Kaski Finance Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "KAHL",
+      "name": "Kalanga Hydro Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "KBL",
+      "name": "Kumari Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "KBLD86",
+      "name": "10.25% Kumari Bank Debenture 2086",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "KBLD89",
+      "name": "11% KBL Debenture 2089",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "KBLD90",
+      "name": "10% KBL Debenture 2090",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "KBLPO",
+      "name": "Kumari Bank Limited Promotor Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "KBSH",
+      "name": "Kutheli Bukhari Small Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "KCDLP",
+      "name": "Kalinchowk Development Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "KDBLPO",
+      "name": "Kasthamandap Development Bank Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "KDBY",
+      "name": "Kumari Dhanabriddhi Yojana",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "KDL",
+      "name": "Kalinchowk Darshan Limited",
+      "sectorId": 4,
+      "sectorName": "Hotels & Tourism",
+      "sectorIndexSymbol": "Hotels And Tourism"
+    },
+    {
+      "symbol": "KDLP",
+      "name": "KALINCHOWK DARSHAN LIMITED Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "KEF",
+      "name": "Kumari Equity Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "KHPL",
+      "name": "Kalinchock Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "KKBLPO",
+      "name": "Kakre Bihar Bikash Bank Ltd Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "KKHC",
+      "name": "Khanikhola Hydropower Co. Ltd.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "KLBS",
+      "name": "Khaptad Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "KLBSL",
+      "name": "Kisan Lagubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "KLBSLP",
+      "name": "Kisan Lagubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "KMCDB",
+      "name": "Kalika Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "KMCDBP",
+      "name": "Kalika Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "KMFL",
+      "name": "Kisan Microfinance Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "KPCL",
+      "name": "Kalika power Company Ltd",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "KPCLPO",
+      "name": "Kalika Power Company Limited Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "KPL",
+      "name": "Kantipur Pharmaceuticals Lab Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "KRBL",
+      "name": "Karnali Development Bank Limited",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "KRBLPO",
+      "name": "Karnali Development Bank Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "KSBBL",
+      "name": "Kamana Sewa Bikas Bank Limited",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "KSBBLD2087",
+      "name": "9% KSBBL Debenture 2087",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "KSBBLD87",
+      "name": "9% Kamana Sewa Bikas Bank Limited Debenture 2087",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "KSBBLP",
+      "name": "Kamana Sewa Bikas Bank Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "KSBBLPNP",
+      "name": "KSBBL 9% Perpetual Non-Cumulative Preference Share",
+      "sectorId": 16,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "KSLY",
+      "name": "Kumari Sunaulo Lagani Yojana",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "KSY",
+      "name": "Kumari Sabal Yojana",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "LBBL",
+      "name": "Lumbini Bikas Bank Ltd.",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "LBBLD89",
+      "name": "11% L.B.B.L. Debenture 2089",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "LBBLPO",
+      "name": "Lumbini Bikas Bank Ltd. Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "LBL",
+      "name": "Laxmi Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "LBLD86",
+      "name": "10% Laxmi Bank Debenture 2086",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "LBLD88",
+      "name": "8.5% Laxmi Bank Debenture 2088",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "LBLPO",
+      "name": "Laxmi Bank Limited Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "LEC",
+      "name": "Liberty Energy Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "LEMF",
+      "name": "Laxmi Equity Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "LFCLPO",
+      "name": "Lumbini Finance Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "LGIL",
+      "name": "Lumbini General Insurance Co. Ltd.",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "LICN",
+      "name": "Life Insurance Co. Nepal",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "LICNPO",
+      "name": "Life Insurance Co. Nepal Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "LIFEINSU",
+      "name": "Life Insurance",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "LIFEINSUIND",
+      "name": "Life Insurance",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "LLBS",
+      "name": "Laxmi Laghubitta Bittiya Sanstha Ltd.",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "LLBSPO",
+      "name": "Laxmi Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "LSD92",
+      "name": "7% Laxmi Sunrise Debenture 2092",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "LSH12",
+      "name": "LS Horizon 12",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "LSL",
+      "name": "Laxmi Sunrise Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "LSLPO",
+      "name": "Laxmi Sunrise Bank Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "LUBLPO",
+      "name": "Lumbini Bank Limited",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "LUK",
+      "name": "Laxmi unnati Kosh",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "LVF1",
+      "name": "Laxmi Value Fund - 1",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "LVF2",
+      "name": "Laxmi Value Fund 2",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "MABEL",
+      "name": "Mabilung Energy Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "MAKAR",
+      "name": "Makar Jitumaya Suri Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "MANDU",
+      "name": "Mandu Hydropower Ltd.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "MANUFACTURE",
+      "name": "Manufacturing",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MANUFACTUREIND",
+      "name": "Manufacturing",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MATRI",
+      "name": "Matribhumi Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "MATRIP",
+      "name": "Matribhumi Lagubitta Bittiya Sanstha Limited Promoter",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MBBLPO",
+      "name": "Mahakali Bikas Bank Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MBJC",
+      "name": "Madhya Bhotekoshi Jalavidyut Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "MBL",
+      "name": "Machhapuchchhre Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "MBLD2085",
+      "name": "10.25% Machhapuchhre Bank Debenture 2085",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MBLD87",
+      "name": "8.50% Machhapuchchhre Debenture 2087",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MBLEF",
+      "name": "MBL Equity Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "MBLPNP",
+      "name": "8.25% Machhapuchchhre Perpetual Non Cumulative Preference Share",
+      "sectorId": 16,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MBLPO",
+      "name": "Machhapuchchhre Bank Limited Promotor Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MCHL",
+      "name": "Menchhiyam Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "MDB",
+      "name": "Miteri Development Bank Limited",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "MDBLPO",
+      "name": "Mahalaxmi Bikas Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MDBPO",
+      "name": "Miteri Development Bank Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MEGA",
+      "name": "Mega Bank Nepal Ltd.",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "MEHL",
+      "name": "Manakamana Engineering Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "MEL",
+      "name": "Modi Energy Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "MEN",
+      "name": "Mountain Energy Nepal Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "MEPDL",
+      "name": "Mount Everest Power Development Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "MERO",
+      "name": "Meromicrofinance Laghubitta Bittiya Sanstha Ltd.",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "MEROPO",
+      "name": "Meromicrofinance Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MFIL",
+      "name": "Manjushree Finance Ltd.",
+      "sectorId": 3,
+      "sectorName": "Finance",
+      "sectorIndexSymbol": "Finance Index"
+    },
+    {
+      "symbol": "MFILPO",
+      "name": "Manjushree Finance Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MFLD85",
+      "name": "9.5% Manjushree Finance Limited Debenture 2085",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MFLPO",
+      "name": "Maha Laxmi Finance Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MHCL",
+      "name": "Molung Hydropower Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "MHL",
+      "name": "Mandakini Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "MHNL",
+      "name": "Mountain Hydro Nepal Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "MICROFINANCE",
+      "name": "Microfinance",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MICROFININD",
+      "name": "Microfinance",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MKCL",
+      "name": "Muktinath Krishi Company Limited",
+      "sectorId": 11,
+      "sectorName": "Others",
+      "sectorIndexSymbol": "Others Index"
+    },
+    {
+      "symbol": "MKHC",
+      "name": "Maya Khola Hydropower Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "MKHL",
+      "name": "Mai Khola Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "MKJC",
+      "name": "Mailung Khola Jal Vidhyut Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "MKLB",
+      "name": "Manakamana Smart Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "MKLBP",
+      "name": "Manakamana Smart Laghubitta Bittiya Sanstha Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MLBBL",
+      "name": "Mithila Laghubitta Bittiya Sanstha Ltd.",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "MLBBLP",
+      "name": "Mithila Laghubitta Bikas Bank Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MLBL",
+      "name": "Mahalaxmi Bikas Bank Ltd.",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "MLBLD89",
+      "name": "11% Mahalaxmi Debenture-2089",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MLBLPO",
+      "name": "Mahalxmi Bikas Bank Ltd. Promotor Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MLBS",
+      "name": "Manushi Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "MLBSL",
+      "name": "Mahila Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "MLBSLP",
+      "name": "Mahila Lagubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MLBSP",
+      "name": "Manushi Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MMDBLP",
+      "name": "Mount Makalu Development Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MMF1",
+      "name": "Mega Mutual Fund-1",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "MMFDB",
+      "name": "Mirmire Microfinance Development Bank Ltd.",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "MMFDBP",
+      "name": "Mirmire Laghubitta Bittiya Sanstha Ltd. Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MMKJL",
+      "name": "Mathillo Mailun Khola Jalvidhyut Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "MNBBL",
+      "name": "Muktinath Bikas Bank Ltd.",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "MNBBLP",
+      "name": "Muktinath Bikas Bank Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MND84",
+      "name": "8.75% Muktinath Debenture/Rinpatra 2084/85",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MND8485",
+      "name": "Muktinath Debenture 2084/85",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MNMF1",
+      "name": "Muktinath Mutual Fund 1",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "MNMF2",
+      "name": "MUKTINATH MUTUAL FUND 2",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "MPFL",
+      "name": "Multipurpose Finance Company Limited",
+      "sectorId": 3,
+      "sectorName": "Finance",
+      "sectorIndexSymbol": "Finance Index"
+    },
+    {
+      "symbol": "MPFLPO",
+      "name": "Multipurpose Finance Company Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MSBBLP",
+      "name": "Manaslu Bikas Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MSHL",
+      "name": "Mid-Solu Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "MSIP",
+      "name": "Machhapuchchhre SIP Yojana",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "MSLB",
+      "name": "Mahuli Laghubitta Bittiya Sanstha Ltd.",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "MSLBP",
+      "name": "Mahuli Laghubitta Bittiya Sanstha Ltd Promoter",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MTBL",
+      "name": "Matribhumi Development Bank Ltd.",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "MUTUAL",
+      "name": "Mutual Fund",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "MUTUALIND",
+      "name": "Mutual Fund",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NABBC",
+      "name": "Narayani Development Bank Limited",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "NABBCP",
+      "name": "Narayani Development Bank Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NABBPO",
+      "name": "Nepal Aawas Finance Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NABIL",
+      "name": "Nabil Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "NABILD2089",
+      "name": "7% Nabil Debenture 2089",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NABILD87",
+      "name": "9% Nabil Debenture 2087",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NABILP",
+      "name": "NABIL Bank Limited Promotor Share",
+      "sectorId": 1,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NABILPNP",
+      "name": "Nabil 8% Perpetual Non Cumulative Preference Share",
+      "sectorId": 16,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NADDF",
+      "name": "Nic Asia Dynamic Debt Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NADEP",
+      "name": "Nadep Laghubitta Bittiya Sanstha Ltd.",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "NADEPP",
+      "name": "Nadep Laghubitta Bittiya Sanstha Ltd. Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NAGRO",
+      "name": "Nepal Agro Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "NBB",
+      "name": "Nepal Bangladesh Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "NBBD2085",
+      "name": "10.25% NBB Debenture 2085",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NBF1",
+      "name": "Nabil Balanced Fund-1",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NBF2",
+      "name": "NABIL BALANCED FUND-2",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NBF3",
+      "name": "Nabil Balanced Fund-3",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NBL",
+      "name": "Nepal Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "NBLD82",
+      "name": "10% Nabil Debenture 2082",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NBLD85",
+      "name": "8% Nabil Debenture 2085",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NBLD87",
+      "name": "8.5% Nepal Bank Debenture 2087",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NBLP",
+      "name": "Nepal Bank Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NBR2087",
+      "name": "8.5% Nepal Bank Rinpatra 2087",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NBSLPO",
+      "name": "Namaste Bittiya Sanstha Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NCCB",
+      "name": "Nepal Credit And Commercial Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "NCCD86",
+      "name": "9.5% NCC Debenture 2086",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NCMPO",
+      "name": "NIDC Capital Markets Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NEF",
+      "name": "Nabil Equity Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NEFLPO",
+      "name": "Nepal Express Finance Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NEPSE",
+      "name": "Nepse",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NESDO",
+      "name": "NESDO Sambridha Laghubitta Bittiye Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "NESDOP",
+      "name": "NESDO Sambridha Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NFCF",
+      "name": "Nabil Flexi Cap Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NFS",
+      "name": "Nepal Finance Ltd.",
+      "sectorId": 3,
+      "sectorName": "Finance",
+      "sectorIndexSymbol": "Finance Index"
+    },
+    {
+      "symbol": "NFSPO",
+      "name": "Nepal Finance Ltd. Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NGF",
+      "name": "Nabil Growth Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NGPL",
+      "name": "Ngadi Group Power Ltd.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "NHDL",
+      "name": "Nepal Hydro Developers Ltd.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "NHPC",
+      "name": "National Hydro Power Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "NI31",
+      "name": "NI 31",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NIBD2082",
+      "name": "10.5% Nepal Investment Bank Debenture 2082",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NIBD2084",
+      "name": "8.5% Nepal Investment Bank Bond",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NIBD84",
+      "name": "8.5% Nepal Investment Bank Debenture 2084",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NIBLGF",
+      "name": "NIBL Growth Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NIBLPF",
+      "name": "NIBL Pragati Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NIBLSF",
+      "name": "NIBL Sahabhagita Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NIBLSTF",
+      "name": "NIBL Stable Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NIBSF1",
+      "name": "NIBL Samriddhi Fund 1",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NIBSF2",
+      "name": "NIBL Samriddhi Fund 2",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NICA",
+      "name": "NIC Asia Bank Ltd.",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "NICAD2091",
+      "name": "7% NIC Asia Debenture 2091",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NICAD8182",
+      "name": "9% NIC Asia Debenture 2081/82",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NICAD8283",
+      "name": "11% NIC Asia Debenture 2082/83",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NICAD85",
+      "name": "NIC Asia Debenture 2085/86",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NICAP",
+      "name": "NIC Asia Bank Limted Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NICBF",
+      "name": "NIC Asia Balanced Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NICD8384",
+      "name": "10.25% NIC Asia Debenture 2083/84",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NICD88",
+      "name": "8.5% NIC Asia Rinpatra 2088",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NICEF",
+      "name": "NIC ASIA Equity Opportunity Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NICELIS",
+      "name": "NIC Asia Equity Linked Investment Scheme",
+      "sectorId": 0,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NICFC",
+      "name": "NIC ASIA Flexi CAP Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NICGF",
+      "name": "NIC Asia Growth Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NICGF2",
+      "name": "NIC Asia Growth Fund-2",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NICL",
+      "name": "Nepal Insurance Co. Ltd.",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "NICLBSL",
+      "name": "NIC Asia Laghubitta Biitiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "NICLBSLP",
+      "name": "NIC ASIA Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NICLPO",
+      "name": "Nepal Insurance Co. Ltd Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NICSF",
+      "name": "NIC Asia Select - 30 (Index Fund)",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NIFRA",
+      "name": "Nepal Infrastructure Bank Limited",
+      "sectorId": 6,
+      "sectorName": "Investment",
+      "sectorIndexSymbol": "Investment"
+    },
+    {
+      "symbol": "NIFRAGED",
+      "name": "Nifra Green Energy Debenture 6% - 2088/89",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NIFRAP",
+      "name": "Nepal Infrastructure Bank Limited Promoter",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NIFRAUR85",
+      "name": "Nifra Urja 7% -2085/86",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NIFRAUR8586",
+      "name": "NIFRA Uraj Rinpatra7%-2085/86",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NIL",
+      "name": "Neco Insurance Co. Ltd.",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "NILPO",
+      "name": "Neco Insurace Co. Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NIMB",
+      "name": "Nepal Investment Mega Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "NIMBD90",
+      "name": "10% NIMB Debenture 2090",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NIMBPO",
+      "name": "Nepal Investment Mega Bank Ltd. Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NLBBL",
+      "name": "Nerude Laghubita Bikas Bank Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "NLBBLP",
+      "name": "Nerude Laghubita Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NLG",
+      "name": "NLG Insurance Company Ltd.",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "NLGPO",
+      "name": "NLG Insurance Company Ltd. Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NLIC",
+      "name": "Nepal Life Insurance Co. Ltd.",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "NLICL",
+      "name": "National Life Insurance Co. Ltd.",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "NLICLP",
+      "name": "National Life Insurance Co. Ltd. Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NLICP",
+      "name": "Nepal Life Insurance Co. Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NLO",
+      "name": "Nepal Lube Oil Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "NMB",
+      "name": "NMB Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "NMB50",
+      "name": "NMB 50",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NMBD2085",
+      "name": "10% NMB DEBENTURE 2085",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NMBD87",
+      "name": "8.50% NMB Rinpatra 2087/88",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NMBD8788",
+      "name": "NMB Debenture 8.50% - 2087/88",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NMBD89",
+      "name": "NMB Debenture 10.75%-2089/2090",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NMBD8990",
+      "name": "NMB Debenture 10.75%-2089/90",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NMBEB9293",
+      "name": "NMB Energy Bond 4% - 2092/93",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NMBHF1",
+      "name": "NMB Hybrid Fund L-1",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NMBHF2",
+      "name": "NMB Hybrid Fund L-II",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NMBMF",
+      "name": "NMB Laghubitta Bittiya Sanstha Ltd.",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "NMBMFP",
+      "name": "NMB Microfinance Bittiya Sanstha Ltd. Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NMBPNP",
+      "name": "NMB Perpetual Non-Cumulative 8.25% Preference Share",
+      "sectorId": 16,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NMBPO",
+      "name": "NMB Bank Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NMBSBF",
+      "name": "NMB Saral Bachat Fund - E",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NMBSBFE",
+      "name": "NMB Saral Bachat Fund-E",
+      "sectorId": 0,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NMBSEL",
+      "name": "NMB Securities Limited",
+      "sectorId": 0,
+      "sectorName": "Tradings",
+      "sectorIndexSymbol": "Trading Index"
+    },
+    {
+      "symbol": "NMBSF1",
+      "name": "NMB Sulav Investment Fund-1",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NMBUR93",
+      "name": "4% NMB Urja Rinpatra (Energy Bond II) 4%-2093/94",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NMBUR9394",
+      "name": "NMB Energy Bond 4% - 2093/94",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NMFBS",
+      "name": "National Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "NMFBSP",
+      "name": "National Laghubitta Bittiya Sanstha Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NMIC",
+      "name": "Nepal Micro Insurance Co. Ltd.",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "NMICP",
+      "name": "Nepal Micro Insurance Company Limited Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NMLBBL",
+      "name": "Nerude Mirmire Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "NMLBBLP",
+      "name": "Nerude Mirmire Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NNFCPO",
+      "name": "Narayani National Finance Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NONLIFEIND",
+      "name": "Non Life",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NONLIFEINSU",
+      "name": "NonLife",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRBBR2067GA",
+      "name": "Bikash Rinpatra 2067 Ga",
+      "sectorId": 0,
+      "sectorName": "Government Bond",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRBBR2067KA",
+      "name": "Bikash Rinpatra 2067 Ka",
+      "sectorId": 0,
+      "sectorName": "Government Bond",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRBBR2067KHA",
+      "name": "Bikash Rinpatra 2067 Kha",
+      "sectorId": 0,
+      "sectorName": "Government Bond",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRBBR2069",
+      "name": "Bikash Rinpatra 2069",
+      "sectorId": 0,
+      "sectorName": "Government Bond",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRBBR2071KA",
+      "name": "Bikash Rinpatra 2071 Ka",
+      "sectorId": 0,
+      "sectorName": "Government Bond",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRBBR2071KHA",
+      "name": "Bikash Rinpatra 2071 Kha",
+      "sectorId": 0,
+      "sectorName": "Government Bond",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRBBR2072",
+      "name": "Bikash Rinpatra 2072",
+      "sectorId": 0,
+      "sectorName": "Government Bond",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRBBR2072KA",
+      "name": "Bikash Rinpatra 2072 Ka",
+      "sectorId": 0,
+      "sectorName": "Government Bond",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRBBR2073",
+      "name": "Bikash Rinpatra 2073 Ka",
+      "sectorId": 0,
+      "sectorName": "Government Bond",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRBBR2075",
+      "name": "Bikash Rinpatra 2075",
+      "sectorId": 0,
+      "sectorName": "Government Bond",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRBBR2075KA",
+      "name": "Bikash Rinpatra 2075 Ka",
+      "sectorId": 0,
+      "sectorName": "Government Bond",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRBBR2076",
+      "name": "Bikash Rinpatra 2076",
+      "sectorId": 0,
+      "sectorName": "Government Bond",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRBBR2076GA",
+      "name": "Bikash Rinpatra 2076 Ga",
+      "sectorId": 0,
+      "sectorName": "Government Bond",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRBBR2076KA",
+      "name": "Bikash Rinpatra 2076 Ka",
+      "sectorId": 0,
+      "sectorName": "Government Bond",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRBBR2076KHA",
+      "name": "Bikash Rinpatra 2076 Kha",
+      "sectorId": 0,
+      "sectorName": "Government Bond",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRBBR2083GHA",
+      "name": "Nepal Rastra Bank Bikash Rinpatra 2083 Gha",
+      "sectorId": 0,
+      "sectorName": "Government Bond",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRBBR2085GHA",
+      "name": "Bikash Rinpatra 2085 Gha",
+      "sectorId": 0,
+      "sectorName": "Government Bond",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRIC",
+      "name": "Nepal Re-Insurance Company Limited",
+      "sectorId": 11,
+      "sectorName": "Others",
+      "sectorIndexSymbol": "Others Index"
+    },
+    {
+      "symbol": "NRICP",
+      "name": "Nepal Reinsurance Company Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NRM",
+      "name": "Nepal Republic Media Limited",
+      "sectorId": 11,
+      "sectorName": "Others",
+      "sectorIndexSymbol": "Others Index"
+    },
+    {
+      "symbol": "NRN",
+      "name": "NRN Infrastructure and Development Limited",
+      "sectorId": 6,
+      "sectorName": "Investment",
+      "sectorIndexSymbol": "Investment"
+    },
+    {
+      "symbol": "NSEWA",
+      "name": "Nepal Seva Laghubitta Bittiya Sanstha Ltd.",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "NSIF2",
+      "name": "NMB Sulav Investment Fund - 2",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NSLB",
+      "name": "Naya Sarathi Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "NSMPO",
+      "name": "Nepal Share Markets Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NSY",
+      "name": "Nepal Life Samriddhi Lagani Yojana",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "NTC",
+      "name": "Nepal Doorsanchar Comapany Limited",
+      "sectorId": 11,
+      "sectorName": "Others",
+      "sectorIndexSymbol": "Others Index"
+    },
+    {
+      "symbol": "NUBL",
+      "name": "Nirdhan Utthan Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "NUBLPO",
+      "name": "Nirdhan Utthan Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NWCL",
+      "name": "Nepal Warehousing Company Limited",
+      "sectorId": 11,
+      "sectorName": "Others",
+      "sectorIndexSymbol": "Others Index"
+    },
+    {
+      "symbol": "NYADI",
+      "name": "Nyadi Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "OFLPO",
+      "name": "Om Finance Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "OHL",
+      "name": "Oriental Hotels Limited",
+      "sectorId": 4,
+      "sectorName": "Hotels & Tourism",
+      "sectorIndexSymbol": "Hotels And Tourism"
+    },
+    {
+      "symbol": "OMPL",
+      "name": "Om Megashree Pharmaceuticals Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "OTHERS",
+      "name": "Others",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "OTHERSIND",
+      "name": "Others",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PADBLP",
+      "name": "Pacific Development Bank Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PBD84",
+      "name": "10.15% Prime Debenture 2084",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PBD85",
+      "name": "8.75% Prime Commercial Bank Debenture 2085",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PBD88",
+      "name": "10% Prime Debenture 2088",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PBD93",
+      "name": "6.25% Prime Bank Debenture 2093",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PBLD84",
+      "name": "10% Prabhu Bank Debenture 2084",
+      "sectorId": 14,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PBLD86",
+      "name": "10.25% Prabhu Bank Debenture 2086",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PBLD87",
+      "name": "8.5% Prabhu Bank Debenture 2087",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PCBL",
+      "name": "Prime Commercial Bank Ltd.",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "PCBLP",
+      "name": "Prime Commercial Bank Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PCIL",
+      "name": "Palpa Cement Industries Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "PDD84",
+      "name": "10.15% Prime Debenture 2084",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PFCPO",
+      "name": "Paschimanchal Finance Co. Ltd.Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PFILPO",
+      "name": "Prudential Finance Company Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PFL",
+      "name": "Pokhara Finance Ltd.",
+      "sectorId": 3,
+      "sectorName": "Finance",
+      "sectorIndexSymbol": "Finance Index"
+    },
+    {
+      "symbol": "PFLBSP",
+      "name": "Patan Finance Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PFLPO",
+      "name": "Pokhara Finance Company Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PHCL",
+      "name": "Peoples Hydropower Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "PIC",
+      "name": "Premier Insurance Co. Ltd.",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "PICL",
+      "name": "Prudential Insurance Co. Ltd.",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "PLI",
+      "name": "Prabhu Life Insurance Limited",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "PLIC",
+      "name": "Prime Life Insurance Company Limited",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "PMHPL",
+      "name": "Panchakanya Mai Hydropower Ltd",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "PMLI",
+      "name": "Prabhu Mahalaxmi Life Insurance Limited",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "PMLIP",
+      "name": "Prabhu Mahalaxmi Life Insurance Limited promotor",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PPCL",
+      "name": "Panchthar Power Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "PPL",
+      "name": "People's Power Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "PRDBLP",
+      "name": "Professional Diyalo Bikas Bank Ltd.\t Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PREFERENCE",
+      "name": "Preference Shares",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PREFERENCESHARES",
+      "name": "Preference Shares",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PRIN",
+      "name": "Prabhu Insurance Ltd.",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "PRINPO",
+      "name": "Prabhu Insurance Company Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PROFL",
+      "name": "Progressive Finance Limited",
+      "sectorId": 3,
+      "sectorName": "Finance",
+      "sectorIndexSymbol": "Finance Index"
+    },
+    {
+      "symbol": "PROFLP",
+      "name": "Progressive Finance Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PROMOTER",
+      "name": "Promoter",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PRSF",
+      "name": "Prabhu Smart Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "PRVU",
+      "name": "Prabhu Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "PRVUPO",
+      "name": "Prabhu Bank Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PSDBLP",
+      "name": "Civil Bank Ltd Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "PSF",
+      "name": "Prabhu Select Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "PSIS",
+      "name": "Prabhu Systematic Investment Scheme",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "PURE",
+      "name": "Pure Energy Ltd.",
+      "sectorId": 11,
+      "sectorName": "Others",
+      "sectorIndexSymbol": "Others Index"
+    },
+    {
+      "symbol": "RADHI",
+      "name": "Radhi Bidyut Company Ltd",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "RAWA",
+      "name": "Rawa Energy Development Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "RBB",
+      "name": "Rastriya Banijya Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "RBBBLP",
+      "name": "Raptibheri Bikas Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "RBBD2088",
+      "name": "7% RBBL Debenture 2088",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "RBBD83",
+      "name": "8.5% RBBL Debenture 2083",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "RBBD89",
+      "name": "6% RBBL Debenture 2089",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "RBBF40",
+      "name": "RBB FOCUS 40",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "RBCL",
+      "name": "Rastriya Beema Company Limited",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "RBCLPO",
+      "name": "Rastriya Beema Company Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "REDBLP",
+      "name": "Reliable Development Bank Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "RFPL",
+      "name": "River Falls Power Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "RHGCL",
+      "name": "Rapti Hydro and General Construction Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "RHPC",
+      "name": "Ridi Hydropower Development Company Ltd.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "RHPL",
+      "name": "RASUWAGADHI HYDROPOWER COMPANY LIMITED",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "RIDI",
+      "name": "Ridi Power Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "RLEL",
+      "name": "Ridge Line Energy Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "RLFL",
+      "name": "Reliance Finance Ltd.",
+      "sectorId": 3,
+      "sectorName": "Finance",
+      "sectorIndexSymbol": "Finance Index"
+    },
+    {
+      "symbol": "RLFLPO",
+      "name": "Reliance Finance Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "RLI",
+      "name": "Reliance Life Insurance Limited",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "RMDC",
+      "name": "RMDC Laghubitta Bittiya Sanstha Ltd.",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "RMF1",
+      "name": "RBB Mutual Fund 1",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "RMF2",
+      "name": "RBB Mutual Fund 2",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "RNLI",
+      "name": "Reliable Nepal Life Insurance Limited",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "RNLIP",
+      "name": "Reliable Nepal Life Insurance Limited Promoter",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "RRHP",
+      "name": "Rairang Hydropower Development Company Ltd.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "RSDC",
+      "name": "RSDC Laghubitta Bittiya Sanstha Ltd.",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "RSDCP",
+      "name": "RSDC Laghubitta Bittiya Sanstha Ltd. Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "RSML",
+      "name": "Reliance Spinning Mills Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "RSY",
+      "name": "Reliable Samriddhi Yojana",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "RSY2",
+      "name": "Reliable Samriddhi Yojana-2",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "RULB",
+      "name": "Rastra Utthan Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "RURU",
+      "name": "Ru Ru Jalbidhyut Pariyojana Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SABBL",
+      "name": "Salapa Bikas Bank Limited",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "SABBLP",
+      "name": "Salapa Bikas Bank Limited Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SABSL",
+      "name": "SABAIKO LAGHUBITTA BITTIYA SANSTHA LIMITED",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "SABSLP",
+      "name": "Sabaiko Laghubitta Bittiya Sanstha Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SADBL",
+      "name": "Shangrila Development Bank Ltd.",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "SADBLP",
+      "name": "Shangrila Development Bank Ltd. Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SAEF",
+      "name": "Sanima Equity Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "SAEF2",
+      "name": "Sanima Equity Fund-2",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "SAFLPO",
+      "name": "Sagarmatha Finance Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SAGAR",
+      "name": "Sagar Distillery Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "SAGF",
+      "name": "Sanima Growth Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "SAHAS",
+      "name": "Sahas Urja Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SAIL",
+      "name": "Shreenagar Agritech Industries Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "SAJHAP",
+      "name": "Sajha Bikas Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SALICO",
+      "name": "Sagarmatha Lumbini Insurance Co. Limited",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "SALICOPO",
+      "name": "Sagarmatha Lumbini Insurance Co. Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SAMAJ",
+      "name": "Samaj Laghubittya Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "SAMAJP",
+      "name": "Samaj Laghubitta Bittiya Sanstha Ltd Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SAND2085",
+      "name": "10% Sanima Bank Limited Debenture",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SANIMA",
+      "name": "Sanima Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "SANIMAPNP",
+      "name": "8.25% Sanima Perpetual Non-Cumulative Preference Share",
+      "sectorId": 16,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SANVI",
+      "name": "Sanvi Energy Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SAPDBL",
+      "name": "Saptakoshi Development Bank Ltd",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "SAPDBLP",
+      "name": "Saptakoshi Development Bank Ltd Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SAPIL",
+      "name": "Sarvottam Paints Industries Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "SARBTM",
+      "name": "Sarbottam Cement Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "SBCF",
+      "name": "Sunrise Bluechip Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "SBD87",
+      "name": "8.5% Sanima Debenture 2087",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SBD89",
+      "name": "10.25% Sanima Debenture 2089",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SBI",
+      "name": "Nepal SBI Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "SBIB2079",
+      "name": "Nepal SBI Bank - 2079",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SBIBD86",
+      "name": "10% Nepal SBI Bank Debenture 2086",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SBID2090",
+      "name": "7% Nepal SBI Bank Debenture 2090",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SBID83",
+      "name": "10.25% Nepal SBI Bank Debenture 2083",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SBID89",
+      "name": "9% Nepal SBI Bank debenture 2089",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SBIPO",
+      "name": "Nepal SBI Bank Ltd. Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SBL",
+      "name": "Siddhartha Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "SBLB2076",
+      "name": "Siddhartha Bank Ltd. Bond -2076",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SBLD2082",
+      "name": "10.5% SBL Debenture 2082",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SBLD2091",
+      "name": "S.B.L Debenture 2091",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SBLD83",
+      "name": "10.25% SBL Debenture 2083",
+      "sectorId": 15,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SBLD84",
+      "name": "8.5% SBL Debenture 2084",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SBLD89",
+      "name": "10.75% SBL Debenture 2089",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SBLPNP",
+      "name": "SBL 8.25% Perpetual Non-Cumulative Preference Share",
+      "sectorId": 16,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SBLPO",
+      "name": "Siddhartha Bank Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SCB",
+      "name": "Standard Chartered Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "SCBD",
+      "name": "10.30% Standard Chartered Bank Nepal Limited Rinpatra",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SCBPO",
+      "name": "Standard Chartered Bank Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SDBD87",
+      "name": "9% Shangri-la Development Bank Debenture 2087",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SDBLPO",
+      "name": "Siddhartha Development Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SDLBSL",
+      "name": "Sadhana Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "SDLBSLP",
+      "name": "Sadhana Laghubitta Bittyia Sanstha Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SEF",
+      "name": "Siddhartha Equity Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "SEF2",
+      "name": "Siddhartha Equity Fund 2",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "SENSFLTIND",
+      "name": "Sensitive Float",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SENSIND",
+      "name": "Sensitive",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SEOS",
+      "name": "Siddhartha Equity Oriented Scheme",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "SETIPO",
+      "name": "Seti Finance Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SEWAPO",
+      "name": "Sewa Bikas Bank Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SFCL",
+      "name": "Samriddhi Finance Company Limited",
+      "sectorId": 3,
+      "sectorName": "Finance",
+      "sectorIndexSymbol": "Finance Index"
+    },
+    {
+      "symbol": "SFCLP",
+      "name": "Samriddhi Finance Company Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SFEF",
+      "name": "Sunrise Focused Equity Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "SFF",
+      "name": "Sanima Flexi Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "SFLPO",
+      "name": "Siddharth Finance Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SFMF",
+      "name": "Sunrise First Mutual Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "SGHC",
+      "name": "Swet-Ganga Hydropower & Construction Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SGHL",
+      "name": "Sanigad Hydro Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SGI",
+      "name": "Sanima General Insurance Limited",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "SGIC",
+      "name": "Sanima GIC Insurance Limited",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "SGICP",
+      "name": "Sanima GIC Insurance Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SHBL",
+      "name": "Sahara Bikas Bank Ltd",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "SHEL",
+      "name": "Singati Hydro Energy Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SHINE",
+      "name": "Shine Resunga Development Bank Ltd.",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "SHINED",
+      "name": "Shine Resunga Debenture",
+      "sectorId": 0,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SHINEP",
+      "name": "Shine Resunga Development Bank Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SHIVM",
+      "name": "SHIVAM CEMENTS LTD",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "SHL",
+      "name": "Soaltee Hotel Limited",
+      "sectorId": 4,
+      "sectorName": "Hotels & Tourism",
+      "sectorIndexSymbol": "Hotels And Tourism"
+    },
+    {
+      "symbol": "SHLB",
+      "name": "Shrijanshil Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "SHLBP",
+      "name": "Shrijanshil Laghubitta Baittiya sanstha Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SHPC",
+      "name": "Sanima Mai Hydropower Ltd.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SIC",
+      "name": "Sagarmatha Insurance Co. Ltd.",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "SICL",
+      "name": "Shikhar Insurance Co. Ltd.",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "SICLPO",
+      "name": "Shikhar Insurance Company Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SIFC",
+      "name": "Shree Investment Finance Co. Ltd.",
+      "sectorId": 3,
+      "sectorName": "Finance",
+      "sectorIndexSymbol": "Finance Index"
+    },
+    {
+      "symbol": "SIFCPO",
+      "name": "Shree Investment & Finance Company Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SIGS1",
+      "name": "Siddhartha Investment Growth Scheme-1",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "SIGS2",
+      "name": "Siddhartha Investment Growth Scheme - 2",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "SIGS3",
+      "name": "Siddhartha Investment Growth Scheme 3",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "SIKLES",
+      "name": "Sikles Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SIL",
+      "name": "Siddhartha Insurance Ltd.",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "SINDU",
+      "name": "Sindhu Bikash Bank Ltd",
+      "sectorId": 2,
+      "sectorName": "Dev Banks",
+      "sectorIndexSymbol": "Development Bank Index"
+    },
+    {
+      "symbol": "SINDUP",
+      "name": "Sindhu Bikash Bank Limited Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SIPD",
+      "name": "Shikhar Power Development Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SJCL",
+      "name": "SANJEN JALAVIDHYUT COMPANY LIMITED",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SJLIC",
+      "name": "SuryaJyoti Life Insurance Company Limited",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "SJLICP",
+      "name": "Suryajyoti Life Insurance Co. Ltd. Promotor Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SKBBL",
+      "name": "Sana Kisan Bikas Laghubitta Bittiya sanstha Limited.",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "SKBBLP",
+      "name": "Sana Kisan Bikas Laghubitta Bittiya sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SKHEL",
+      "name": "Suryakunda Hydro Electric Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SKHL",
+      "name": "Super Khudi Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SLBBL",
+      "name": "Swarojgar Laghubitta Bittiya Sanstha Ltd.",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "SLBBLP",
+      "name": "Swarojgar Laghu Bitta Bikas Bank Ltd. Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SLBS",
+      "name": "Suryodaya Laghubitta Bittiya Sanstha Ltd.",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "SLBSL",
+      "name": "Samudayik Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "SLBSLPO",
+      "name": "Samudayik Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SLCF",
+      "name": "Sanima Large Cap Fund",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "SLI",
+      "name": "Sanima Life Insurance Limited",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "SLICL",
+      "name": "Surya Life Insurance Company Limited",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "SLICLP",
+      "name": "Surya Life Insurance Co. Ltd. Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SLK",
+      "name": "Shubha Laxmi Kosh",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "SMATA",
+      "name": "Samata Gharelu Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "SMATAP",
+      "name": "Samata Gharelu Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SMB",
+      "name": "Support Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "SMBPO",
+      "name": "Support Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SMFBS",
+      "name": "Swabhimaan Laghubitta Bittiya Sanstha Ltd",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "SMFBSP",
+      "name": "Swabhimaan Laghubitta Bittiya sanstha Limited",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SMFDB",
+      "name": "Summit Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "SMFDBP",
+      "name": "Summit Laghubitta Bittiya Sanstha Ltd. Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SMH",
+      "name": "Super Mai Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SMHL",
+      "name": "Super Madi Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SMJC",
+      "name": "Sagarmatha Jalabidhyut Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SMPDA",
+      "name": "Sampada Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "SMPDAP",
+      "name": "Sampada Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SNLI",
+      "name": "Sun Nepal Life Insurance Company Limited",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "SNLIP",
+      "name": "Sun Nepal Life Insurance Company Limited promoter",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SNMAPO",
+      "name": "Sanima Bank Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SNORL",
+      "name": "Snow Rivers Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SODLBP",
+      "name": "Society Development Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SOHL",
+      "name": "Solu Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SONA",
+      "name": "Sonapur Minerals and Oil Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "SOPL",
+      "name": "Sopan Pharmaceuticals Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "SPC",
+      "name": "Samling Power Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SPDL",
+      "name": "Synergy Power Development Ltd.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SPHL",
+      "name": "Sayapatri Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SPIL",
+      "name": "Siddhartha Premier Insurance Limited",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "SPILPO",
+      "name": "Siddhartha Premier Insurance Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SPL",
+      "name": "Shuvam Power Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SRBL",
+      "name": "Sunrise Bank Limited",
+      "sectorId": 1,
+      "sectorName": "Banking",
+      "sectorIndexSymbol": "Banking SubIndex"
+    },
+    {
+      "symbol": "SRBLD83",
+      "name": "10.25% Sunrise Bank Debenture 2083",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SRBLPO",
+      "name": "Sunrise Bank Ltd Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SRD80",
+      "name": "10% Sunrise Debenture 2080",
+      "sectorId": 15,
+      "sectorName": "Corporate Debenture",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SRLI",
+      "name": "Sanima Reliance Life Insurance Limited",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "SRLIP",
+      "name": "Sanima Reliance Life Insurance Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SSHL",
+      "name": "Shiva Shree Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "SSIS",
+      "name": "Siddhartha Systematic Investment Scheme",
+      "sectorId": 13,
+      "sectorName": "Mutual Fund",
+      "sectorIndexSymbol": "Mutual Fund"
+    },
+    {
+      "symbol": "STC",
+      "name": "Salt Trading Corporation",
+      "sectorId": 12,
+      "sectorName": "Tradings",
+      "sectorIndexSymbol": "Trading Index"
+    },
+    {
+      "symbol": "SUBBLP",
+      "name": "Subhechha Bikas Bank Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SUPRMP",
+      "name": "Supreme Development Bank Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SWASTIK",
+      "name": "Swastik Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "SWASTIKP",
+      "name": "Swastik Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SWBBL",
+      "name": "Swabalamban Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "SWBBLP",
+      "name": "Swabalamban Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SWBBLPO",
+      "name": "Swabalamban Laghubitta Bittiya Sanstha Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SWMF",
+      "name": "Suryodaya Womi Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "SWMFPO",
+      "name": "Suryodaya Womi Laghubitta Bittiya Sanstha Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "SYPNL",
+      "name": "SY Panel Nepal Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "TAMOR",
+      "name": "Sanima Middle Tamor Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "TBBLP",
+      "name": "Triveni Bikas Bank Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "TDBLPO",
+      "name": "Tourism Development Bank Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "TPC",
+      "name": "Terhathum Power Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "TPKHL",
+      "name": "Taksar Pikhuwa Khola Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "TRADINGIND",
+      "name": "Trading",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "TRDIND",
+      "name": "Tradings",
+      "sectorId": 0,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "TRH",
+      "name": "Taragaon Regency Hotel Limited",
+      "sectorId": 4,
+      "sectorName": "Hotels & Tourism",
+      "sectorIndexSymbol": "Hotels And Tourism"
+    },
+    {
+      "symbol": "TSHL",
+      "name": "Three Star Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "TTL",
+      "name": "Trade Tower Limited",
+      "sectorId": 11,
+      "sectorName": "Others",
+      "sectorIndexSymbol": "Others Index"
+    },
+    {
+      "symbol": "TVCL",
+      "name": "Trishuli Jal Vidhyut Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "UAIL",
+      "name": "United Ajod Insurance Limited",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "UAILPO",
+      "name": "United Ajod Insurance Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "UFCLPO",
+      "name": "Union Finance Co. Ltd.Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "UFILPO",
+      "name": "Unique Finance Ltd. Promoter",
+      "sectorId": 14,
+      "sectorName": "N/A",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "UFLPO",
+      "name": "United Finance Company Limited Promoter Share",
+      "sectorId": 0,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "UHEWA",
+      "name": "Upper Hewakhola Hydropower Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "UIC",
+      "name": "United Insurance Co. (Nepal) Ltd.",
+      "sectorId": 10,
+      "sectorName": "Non-Life Insurance",
+      "sectorIndexSymbol": "Non Life Insurance"
+    },
+    {
+      "symbol": "ULBSL",
+      "name": "Upakar Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "ULBSLPO",
+      "name": "Upakar Laghubitta Bittiya Sanstha Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "ULHC",
+      "name": "Upper Lohore Khola Hydropower Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "ULI",
+      "name": "Union Life Insurance Company Limited",
+      "sectorId": 7,
+      "sectorName": "Life Insurance",
+      "sectorIndexSymbol": "Life Insurance"
+    },
+    {
+      "symbol": "UMHL",
+      "name": "United Modi Hydropower Ltd.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "UMRH",
+      "name": "United IDI Mardi RB Hydropower Limited.",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "UNHPL",
+      "name": "Union Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "UNL",
+      "name": "Unilever Nepal Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
+    },
+    {
+      "symbol": "UNLB",
+      "name": "Unique Nepal Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "UNLBP",
+      "name": "Unique Nepal Laghubitta Bittiya Sanstha Limited Promoter",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "UPCL",
+      "name": "UNIVERSAL POWER COMPANY LTD",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "UPPER",
+      "name": "Upper Tamakoshi Hydropower Ltd",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "USHEC",
+      "name": "Upper Solu Hydro Electric Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "USHL",
+      "name": "Upper Syange Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "USLB",
+      "name": "Unnati Sahakarya Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "USLBP",
+      "name": "Unnati Sahakarya Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "VLBS",
+      "name": "Vijaya laghubitta Bittiya Sanstha Ltd.",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "VLBSPO",
+      "name": "Vijaya laghubitta Bittiya Sanstha Ltd. Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "VLUCL",
+      "name": "Vision Lumbini Urja Company Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    },
+    {
+      "symbol": "WNLB",
+      "name": "WEAN Nepal Laghubitta Bittiya Sanstha Limited",
+      "sectorId": 9,
+      "sectorName": "Microfinance",
+      "sectorIndexSymbol": "Microfinance Index"
+    },
+    {
+      "symbol": "WNLBP",
+      "name": "Wean Nepal Laghubitta Bittiya Sanstha Limited Promoter Share",
+      "sectorId": 14,
+      "sectorName": "Promotor Share",
+      "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "YMHL",
+      "name": "Yambaling Hydropower Limited",
+      "sectorId": 5,
+      "sectorName": "Hydropower",
+      "sectorIndexSymbol": "HydroPower Index"
+    }
+  ]
+}

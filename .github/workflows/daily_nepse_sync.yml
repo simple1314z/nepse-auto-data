@@ -1,0 +1,72 @@
+name: Auto Download NEPSE Data
+
+on:
+  schedule:
+    # NEPSE trades Sun-Thu (0-4) and closes at 3:00 PM NPT (09:15 UTC).
+    # 09:50 UTC = 3:35 PM NPT (primary post-close run after broker IDs settle at 3:11 PM NPT)
+    # 11:00 UTC = 4:45 PM NPT (catch-up run if upstream portals updated late)
+    - cron: "50 9 * * 0-4"
+    - cron: "0 11 * * 0-4"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Optional specific date (YYYY-MM-DD) for floorsheet backfill"
+        required: false
+        default: ""
+      force_floorsheet:
+        description: "Re-download floorsheet even if CSV already exists"
+        type: boolean
+        default: false
+
+concurrency:
+  group: nepse-auto-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync-nepse:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Download latest NEPSE & extension datasets
+        env:
+          INPUT_DATE: ${{ github.event.inputs.date }}
+          FORCE_FS: ${{ github.event.inputs.force_floorsheet }}
+        run: |
+          ARGS=""
+          if [ -n "$INPUT_DATE" ]; then
+            ARGS="$ARGS --date $INPUT_DATE"
+          fi
+          if [ "$FORCE_FS" = "true" ]; then
+            ARGS="$ARGS --force-floorsheet"
+          fi
+          python scripts/download_nepse_data.py $ARGS
+
+      - name: Commit and push updated data
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add floorsheet/ meta/ ohlc_unadjusted_stock/ market_snapshot/ ohlc_index/ history/ fundamentals/ news/ extension_data/
+          if git diff --cached --quiet; then
+            echo "No new trading data to commit (holiday or already up to date)."
+            exit 0
+          fi
+          git commit -m "data: auto-update NEPSE datasets ($(TZ='Asia/Kathmandu' date +'%Y-%m-%d %H:%M NPT'))"
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main && exit 0
+            echo "Push retry $i..."
+            sleep 5
+          done
+          exit 1

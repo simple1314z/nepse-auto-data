@@ -1,0 +1,370 @@
+[
+  {
+    "brokerId": "1",
+    "name": "Kumari Securities Private Limited"
+  },
+  {
+    "brokerId": "3",
+    "name": "Arun Securities (PVT) Ltd."
+  },
+  {
+    "brokerId": "4",
+    "name": "Opal Securities Investment (PVT) Ltd."
+  },
+  {
+    "brokerId": "5",
+    "name": "Market Securities & Exchange (PVT) Ltd."
+  },
+  {
+    "brokerId": "6",
+    "name": "Agrawal Securities (PVT) Ltd."
+  },
+  {
+    "brokerId": "7",
+    "name": "J.F. Securities (PVT) Ltd."
+  },
+  {
+    "brokerId": "8",
+    "name": "Ashutosh Brokerage & Securities (PVT) Ltd."
+  },
+  {
+    "brokerId": "10",
+    "name": "Pragyan Securities (PVT) Ltd."
+  },
+  {
+    "brokerId": "11",
+    "name": "Malla & Malla Stock Broking Company Pvt. Limited"
+  },
+  {
+    "brokerId": "13",
+    "name": "Thrive Brokerage House Pvt. Ltd"
+  },
+  {
+    "brokerId": "14",
+    "name": "Nepal Stock House (PVT) Ltd."
+  },
+  {
+    "brokerId": "16",
+    "name": "Primo Securities (PVT) Ltd."
+  },
+  {
+    "brokerId": "17",
+    "name": "ABC Securities Private Limited"
+  },
+  {
+    "brokerId": "18",
+    "name": "Sagarmatha Securities Private Limited"
+  },
+  {
+    "brokerId": "19",
+    "name": "Nepal Investment And Securities Trading Private Limited"
+  },
+  {
+    "brokerId": "20",
+    "name": "Sipla Securities Private Limited"
+  },
+  {
+    "brokerId": "21",
+    "name": "Midas Stock Broking Company Private Limited"
+  },
+  {
+    "brokerId": "22",
+    "name": "Siprabi Securities Pvt. Ltd."
+  },
+  {
+    "brokerId": "25",
+    "name": "Sweta Securities Private Limited"
+  },
+  {
+    "brokerId": "26",
+    "name": "Asian Securities Private Ltd."
+  },
+  {
+    "brokerId": "28",
+    "name": "Shree Krishna Securities Ltd."
+  },
+  {
+    "brokerId": "29",
+    "name": "Trisul Securities & Invt. Ltd."
+  },
+  {
+    "brokerId": "32",
+    "name": "Premier Securities Company Ltd."
+  },
+  {
+    "brokerId": "33",
+    "name": "Dakshinkali Investment & Securities Pvt. Ltd."
+  },
+  {
+    "brokerId": "34",
+    "name": "Vision Securities Pvt. Ltd"
+  },
+  {
+    "brokerId": "35",
+    "name": "Kohinoor Investment & Securities Pvt. Ltd."
+  },
+  {
+    "brokerId": "36",
+    "name": "Secured Securities Ltd."
+  },
+  {
+    "brokerId": "37",
+    "name": "Swarna Laxmi Securities Pvt. Ltd."
+  },
+  {
+    "brokerId": "38",
+    "name": "Dipshikha Dhitopatra Karobar Co. Pvt Ltd."
+  },
+  {
+    "brokerId": "39",
+    "name": "Sumeru Securities Pvt. Ltd."
+  },
+  {
+    "brokerId": "40",
+    "name": "Creative Securities Pvt Ltd"
+  },
+  {
+    "brokerId": "41",
+    "name": "Linch Stock Market Ltd."
+  },
+  {
+    "brokerId": "42",
+    "name": "Sani Securities Company Ltd."
+  },
+  {
+    "brokerId": "43",
+    "name": "South Asian Bulls Pvt. Ltd."
+  },
+  {
+    "brokerId": "44",
+    "name": "Dynamic Money Managers Securities Pvt. Ltd."
+  },
+  {
+    "brokerId": "45",
+    "name": "Imperial Securities Company Pvt. Ltd."
+  },
+  {
+    "brokerId": "46",
+    "name": "Kalika Securities Pvt. Ltd."
+  },
+  {
+    "brokerId": "47",
+    "name": "Neev Securities Pvt. Ltd."
+  },
+  {
+    "brokerId": "48",
+    "name": "Trishakti Securities Public Limited"
+  },
+  {
+    "brokerId": "49",
+    "name": "Online Securities Pvt. Ltd."
+  },
+  {
+    "brokerId": "50",
+    "name": "Cristal Kanchanjanga Securities Pvt. Ltd."
+  },
+  {
+    "brokerId": "51",
+    "name": "Oxford Securities Pvt. Ltd."
+  },
+  {
+    "brokerId": "52",
+    "name": "Sundhara Securities Limited"
+  },
+  {
+    "brokerId": "53",
+    "name": "Investment Management Nepal Pvt. Ltd."
+  },
+  {
+    "brokerId": "54",
+    "name": "Sewa Securities Pvt. Ltd."
+  },
+  {
+    "brokerId": "55",
+    "name": "Bhrikuti Stock Broking Co. Pvt. Ltd."
+  },
+  {
+    "brokerId": "56",
+    "name": "Sri Hari Securities Pvt. Ltd."
+  },
+  {
+    "brokerId": "57",
+    "name": "Aryatara Investment & Securities"
+  },
+  {
+    "brokerId": "58",
+    "name": "Naasa Securities Co. Ltd."
+  },
+  {
+    "brokerId": "59",
+    "name": "Deevyaa Securities & Stock House Pvt. Ltd"
+  },
+  {
+    "brokerId": "60",
+    "name": "Nagarik Stock Dealer"
+  },
+  {
+    "brokerId": "61",
+    "name": "Bhole Ganesh Securities LTD"
+  },
+  {
+    "brokerId": "62",
+    "name": "Capital Max Securities Ltd"
+  },
+  {
+    "brokerId": "63",
+    "name": "Himalayan Brokerage Company Limited"
+  },
+  {
+    "brokerId": "64",
+    "name": "SUN Securities PVT LTD"
+  },
+  {
+    "brokerId": "65",
+    "name": "Sharepro Securities Private Limited"
+  },
+  {
+    "brokerId": "66",
+    "name": "Miyo Securities Pvt Ltd"
+  },
+  {
+    "brokerId": "67",
+    "name": "Property Wizard Limited"
+  },
+  {
+    "brokerId": "68",
+    "name": "Elite Stock House Limited"
+  },
+  {
+    "brokerId": "69",
+    "name": "Index Securities Limited"
+  },
+  {
+    "brokerId": "70",
+    "name": "Infinity Securities Limited"
+  },
+  {
+    "brokerId": "71",
+    "name": "Shubhakamana Securities Pvt. LTD"
+  },
+  {
+    "brokerId": "72",
+    "name": "Hatemalo Financial Services Private Limited"
+  },
+  {
+    "brokerId": "73",
+    "name": "Money World Share Exchange PVT Ltd"
+  },
+  {
+    "brokerId": "74",
+    "name": "Kalash Stock Market Pvt. Ltd."
+  },
+  {
+    "brokerId": "75",
+    "name": "Mega Stock Markets Limited"
+  },
+  {
+    "brokerId": "76",
+    "name": "Machhapuchchhre Securities Limited"
+  },
+  {
+    "brokerId": "77",
+    "name": "Nabil Stock Dealer Ltd."
+  },
+  {
+    "brokerId": "78",
+    "name": "Garima Securities Limited"
+  },
+  {
+    "brokerId": "79",
+    "name": "Pahi Investment Pvt. Ltd."
+  },
+  {
+    "brokerId": "80",
+    "name": "Indira Securities Pvt. Ltd"
+  },
+  {
+    "brokerId": "81",
+    "name": "Aakashbhairab Securities Ltd."
+  },
+  {
+    "brokerId": "82",
+    "name": "N.M.B. Securities Limited"
+  },
+  {
+    "brokerId": "83",
+    "name": "Sanima Securities Limited"
+  },
+  {
+    "brokerId": "84",
+    "name": "Milky Way Share Broker Company LTD"
+  },
+  {
+    "brokerId": "85",
+    "name": "Capital Hub P. Ltd"
+  },
+  {
+    "brokerId": "86",
+    "name": "Stoxkarts Securities Limited"
+  },
+  {
+    "brokerId": "87",
+    "name": "S.P.S.A. Securities Limited"
+  },
+  {
+    "brokerId": "88",
+    "name": "Blue Chip Securities Ltd"
+  },
+  {
+    "brokerId": "89",
+    "name": "JBNL Securities Ltd"
+  },
+  {
+    "brokerId": "90",
+    "name": "Sajilo Broker Limited"
+  },
+  {
+    "brokerId": "91",
+    "name": "C.B.I.L. Securities Limited"
+  },
+  {
+    "brokerId": "92",
+    "name": "Roadshow Securities Limited"
+  },
+  {
+    "brokerId": "93",
+    "name": "Beni Securities Pvt. Ltd."
+  },
+  {
+    "brokerId": "94",
+    "name": "K.B.L. Securities Limited"
+  },
+  {
+    "brokerId": "95",
+    "name": "Magnet Securities and Investment Company Private Limited"
+  },
+  {
+    "brokerId": "96",
+    "name": "Himalayan Securities Limited"
+  },
+  {
+    "brokerId": "97",
+    "name": "R.B.B. Securities Company Ltd"
+  },
+  {
+    "brokerId": "98",
+    "name": "TradeMow Securities Private Limited"
+  },
+  {
+    "brokerId": "99",
+    "name": "Prabhu Stock Market Limited"
+  },
+  {
+    "brokerId": "100",
+    "name": "Sunrise Securities Limited"
+  },
+  {
+    "brokerId": "101",
+    "name": "Apple Securities Private Limited"
+  }
+]

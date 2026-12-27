@@ -1,0 +1,1 @@
+# Uses Python 3.11+ standard library only (zero external dependencies needed for fast GitHub Actions runs).

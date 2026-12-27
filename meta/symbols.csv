@@ -1,0 +1,811 @@
+symbol,name,sectorId,sectorName,sectorIndexSymbol
+10NICD208586,10% NIC Asia Debenture 2085/86,15,N/A,
+8NIB2078,8% NIB Debenture 2078,15,N/A,
+9,Nepal Rastra Bank Nagarik Bachatpatra 2082 Ka,0,Government Bond,
+9CCBL87,9% Century Debenture 2087,15,N/A,
+9CSB82,9% Citizen Saving Bond 2082,15,N/A,
+9JBBB87,Jyoti Bikash Bank Bond 2087,15,N/A,
+ACEDPO,Ace Development Bank Ltd. Promoter,14,N/A,
+ACLBSL,Aarambha Chautari Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+ACLBSLP,Aarambha Chautari Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+ADBL,Agriculture Development Bank Limited,1,Banking,Banking SubIndex
+ADBLB,4% Agricultural Bond,0,Others,Others Index
+ADBLB86,Agricultural Bond (8 Year),15,Corporate Debenture,
+ADBLB87,Agricultural Bond (9 Year),0,Others,Others Index
+ADBLD83,10.35% Agricultural Bank Debenture 2083,15,Corporate Debenture,
+ADLB,Adarsha Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+AEL,Aashutosh Energy Limited,5,Hydropower,HydroPower Index
+AHL,Asian Hydropower Limited,5,Hydropower,HydroPower Index
+AHPC,Arun Valley Hydropower Development Co. Ltd.,5,Hydropower,HydroPower Index
+AIL,Ajod Insurance Limited,10,Non-Life Insurance,Non Life Insurance
+AKBSL,ADHIKHOLA LAGHUBITTA BITTIYA SANSTHA LIMITED,9,Microfinance,Microfinance Index
+AKJCL,Ankhu Khola Jalvidhyut Company Ltd,5,Hydropower,HydroPower Index
+AKPL,Arun Kabeli Power Ltd.,5,Hydropower,HydroPower Index
+ALBSL,Asha Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+ALBSLP,Asha Laghubitta Bittiya Sanstha Ltd Promoter Share,14,Promotor Share,
+ALDBLP,Alpine Development Bank Limited Promoter,14,N/A,
+ALICL,Asian Life Insurance Co. Limited,7,Life Insurance,Life Insurance
+ALICLP,Asian Life Insurance Co. Ltd Promoter Share,14,Promotor Share,
+ANLB,Aatmanirbhar Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+ANLBP,Aatmanirbhar Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+APEXPO,Apex Development Bank Ltd. Promoter,14,N/A,
+APHL,Appolo Hydropower Limited,5,Hydropower,HydroPower Index
+API,Api Power Company Ltd.,5,Hydropower,HydroPower Index
+ARDBLPL,Araniko Development Bank Limited Promoter,14,N/A,
+AVYAN,Aviyan Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+AVYANP,Aviyan Laghubitta Bittiya Sanstha Limited Promotor Share,14,Promotor Share,
+BANDIPUR,Bandipur Cablecar and Tourism Limited,4,Hotels & Tourism,Hotels And Tourism
+BANKING,Banking,0,N/A,
+BANKINGIND,Banking,0,N/A,
+BARUN,Barun Hydropower Co. Ltd.,5,Hydropower,HydroPower Index
+BBBLNP,Bagheshwori Development Bank Limited,14,N/A,
+BBC,Bishal Bazar Company Limited,12,Tradings,Trading Index
+BEDC,Bhugol Energy Development Company Limited,5,Hydropower,HydroPower Index
+BENH,Beni Hydropower Project Ltd.,5,Hydropower,HydroPower Index
+BFC,Best Finance Company Ltd.,3,Finance,Finance Index
+BFCLPO,Bhaktapur Finance Co. Ltd. Promoter,14,N/A,
+BFCPO,Best Finance Company Ltd. Promoter,14,N/A,
+BGDBLP,Bagmati Development Bank Ltd. Promoter,14,N/A,
+BGWT,Bhagawati Hydropower Development Company Ltd.,5,Hydropower,HydroPower Index
+BHCL,Bikash Hydropower Company Limited,5,Hydropower,HydroPower Index
+BHDC,Bindyabasini Hydropower Development Company Limited,5,Hydropower,HydroPower Index
+BHL,Balephi Hydropower Limited,5,Hydropower,HydroPower Index
+BHPL,Barahi Hydropower Public Limited,5,Hydropower,HydroPower Index
+BJHL,Bhujung Hydropower Limited,5,Hydropower,HydroPower Index
+BLDBLP,Biratlaxmi Bikas Bank Limited Promoter,14,N/A,
+BNHC,Buddhabhumi Nepal Hydropower Company Limited,5,Hydropower,HydroPower Index
+BNL,Bottlers Nepal (Balaju) Limited,8,Manufacturing,Manufacturing And Processing
+BNT,Bottlers Nepal (Terai) Limited,8,Manufacturing,Manufacturing And Processing
+BOKD2079,8% BOK Debenture 2079,0,Corporate Debenture,
+BOKD2086,8.5% Bank of Kathmadu Limited 2086,0,Corporate Debenture,
+BOKD86,8.5% BOK Debenture 2086,15,Corporate Debenture,
+BOKD86KA,"BOK Debenture 2086 ""KA""",15,Corporate Debenture,
+BOKL,Bank of Kathmandu Ltd.,1,Banking,Banking SubIndex
+BPCL,Butwal Power Company Limited,5,Hydropower,HydroPower Index
+BPW,BPW LAghubitta Bittya Sanstha Limited,9,Microfinance,Microfinance Index
+BPWP,BPW Laghubitta Bittiya Sanstha Promoter,14,N/A,
+BUDBLP,Business Universal Development Bank Ltd. Promoter,14,N/A,
+BUNGAL,Bungal Hydro Limited,5,Hydropower,HydroPower Index
+C30MF,Citizens Super 30 Mutual Fund,13,Mutual Fund,Mutual Fund
+CBBL,Chhimek Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+CBBLPO,Chhimek Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+CBL,Civil Bank Ltd,1,Banking,Banking SubIndex
+CBLD88,Civil Bank Debenture 2088,15,Corporate Debenture,
+CCBD88,Century Debenture 2088,15,Corporate Debenture,
+CCBL,Century Commercial Bank Ltd.,1,Banking,Banking SubIndex
+CEDBLP,Clean Energy Development Bank Limited Promoter,14,N/A,
+CFCL,Central Finance Co. Ltd.,3,Finance,Finance Index
+CFCLPO,Central Finance Company Limited Promoter Share,14,Promotor Share,
+CGH,Chandragiri Hills Limited,4,Hotels & Tourism,Hotels And Tourism
+CHCL,Chilime Hydropower Company Limited,5,Hydropower,HydroPower Index
+CHDC,CEDB Holdings Limited,6,Investment,Investment
+CHL,Chhyangdi Hydropower Ltd.,5,Hydropower,HydroPower Index
+CIT,Citizen Investment Trust,6,Investment,Investment
+CITPO,Citizen Investment Trust Promoter Share,14,Promotor Share,
+CITY,City Hotel Limited,4,Hotels & Tourism,Hotels And Tourism
+CIZBD86,10.25% Citizens Bank Debenture 2086,15,Corporate Debenture,
+CIZBD90,10% Citizens Bank Debenture 2090,15,N/A,
+CKHL,Chirkhwa Hydropower Limited,5,Hydropower,HydroPower Index
+CLI,Citizen Life Insurance Company Limited,7,Life Insurance,Life Insurance
+CLIP,Citizen Life Insurance Company Limited Promoter Share,0,Promotor Share,
+CMF1,Citizens Mutual Fund -1,13,Mutual Fund,Mutual Fund
+CMF2,CITIZENS MUTUAL FUND 2,13,Mutual Fund,Mutual Fund
+CNDBLP,Country Development Bank Ltd. Promoter,14,N/A,
+CORBL,Corporate Development Bank Limited,2,Dev Banks,Development Bank Index
+CORBLP,Corporate Development Bank Limited Promoter,14,N/A,
+CORBLPO,Corporate Development Bank Ltd. Promoter Share,0,Promotor Share,
+CREST,Crest Micro Life Insurance Ltd.,7,Life Insurance,Life Insurance
+CRESTP,Crest Micro Life Insurance Limited Promoter share,0,Promotor Share,
+CS50,Citizens Super 50,13,Mutual Fund,Mutual Fund
+CSB2084,11.50% Citizens Saving Bond 2084 'Ka',15,N/A,
+CSBY,Citizens Sadabahar Yojana,13,Mutual Fund,Mutual Fund
+CSDBLP,Cosmos Development Bank Ltd. Promoter,14,N/A,
+CSY,Citizens Santulit Yojana,13,Mutual Fund,Mutual Fund
+CYCL,CYC Nepal Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+CYCLP,CYC Nepal Laghubitta Bittiya Sanstha Limited Promoter Share,0,Promotor Share,
+CZBIL,Citizen Bank International Limited,1,Banking,Banking SubIndex
+CZBILP,Citizens Bank Internatioal Limited Promoter Share,0,Promotor Share,
+CZBILPO,Citizens Bank International Limited Promoter,14,N/A,
+DDBL,Deprosc Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+DDBLPO,Deprosc LaghuBitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+DEBENTURE,Debenture,0,N/A,
+DEVBANK,Dev Banks,0,N/A,
+DEVBANKIND,Dev Banks,0,N/A,
+DHEL,Daramkhola Hydro Energy Limited,5,Hydropower,HydroPower Index
+DHPL,Dibyashwori Hydropower Ltd.,5,Hydropower,HydroPower Index
+DLBS,Dhaulagiri Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+DOLTI,Dolti Power Company Limited,5,Hydropower,HydroPower Index
+DORDI,Dordi Khola Jal Bidyut Company Limited,5,Hydropower,HydroPower Index
+EBL,Everest Bank Limited,1,Banking,Banking SubIndex
+EBLB2079,Everest Bank Limited--2079,0,Corporate Debenture,
+EBLD2078,8% EBL Debenture 2078,15,N/A,
+EBLD85,10.50% Everest Bank Limited Debenture 2085,15,Corporate Debenture,
+EBLD86,8.5% of Everest Bank Limited Debenture 2086,15,Corporate Debenture,
+EBLD91,Everest Bank Limited Rinpatra 2091,15,Corporate Debenture,
+EBLE89,Everest Bank Limited Urja Rinpatra 2089,0,Corporate Debenture,
+EBLEB89,"Everest Bank Limited Energy Bond, 2089",15,N/A,
+EBLPO,Everest Bank Limited Promoter Share,14,Promotor Share,
+ECL,Everest Colour Limited,8,Manufacturing,Manufacturing And Processing
+EDBL,Excel Development Bank Ltd.,2,Dev Banks,Development Bank Index
+EDBLPO,Excel Development Bank Ltd. Promoter Share,14,Promotor Share,
+EFLPO,Everest Finance Ltd. Promoter,14,N/A,
+EHPL,Eastern Hydropower Limited,5,Hydropower,HydroPower Index
+EIC,Everest Insurance Co. Ltd.,10,Non-Life Insurance,Non Life Insurance
+EKBLPO,Ekata Bikas Bank Ltd. Promoter,14,N/A,
+ELIS,NIC Asia Equity Linked Investment Scheme,13,Mutual Fund,Mutual Fund
+ENL,Emerging Nepal Limited,6,Investment,Investment
+ENLP,Emerging nepal limited Promoter,14,N/A,
+FINANCE,Finance,0,N/A,
+FINANCEIND,Finance,0,N/A,
+FLOATIND,Float,0,N/A,
+FMDBL,First Micro Finance Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+FMDBLP,First Micro Finance Laghubitta Bittiya Sanstha Ltd. Promoter Share,14,Promotor Share,
+FOWAD,Forward Microfinance Laghubitta Bittiya Sanstha Ltd.,9,Microfinance,Microfinance Index
+FOWADP,Forward Community Microfinance Bittiya Sanstha Ltd Promoter Share,14,Promotor Share,
+GABLPO,Gaumukhee Bikas Bank Ltd. Promoter,14,N/A,
+GASY,Garima Subarna Yojana,0,Mutual Fund,Mutual Fund
+GBBD85,"Garima Debenture, 2085",15,Corporate Debenture,
+GBBL,Garima Bikas Bank Limited,2,Dev Banks,Development Bank Index
+GBBLPO,Garima Bikas Bank Limited Promoter Share,14,Promotor Share,
+GBD80,10.25% Global IME Bank Limited Debenture 2080/81,0,Corporate Debenture,
+GBD8081,0.25% Global IME Bank Limited Debenture 2080/81,15,N/A,
+GBILD84,Global IME Bank Debenture 2084/85,0,Corporate Debenture,
+GBILD8485,11.25% Global IME Bank Debenture 2084/85,15,N/A,
+GBILD86,8.5% Global IME Bank Limited Debenture 2086/87,0,Corporate Debenture,
+GBILD8687,Global IME Bank Limited Debenture 2086/87,15,N/A,
+GBIME,Global IME Bank Limited,1,Banking,Banking SubIndex
+GBIMEB2076,Global IME Bank -2076,0,Corporate Debenture,
+GBIMEP,Global IME Bank Limited Promoter Share,14,Promotor Share,
+GBIMESY2,Global IME Samunnat Yojana - II,13,Mutual Fund,Mutual Fund
+GBLBS,Grameen Bikas Laghubitta Bittiya Sanstha Ltd.,9,Microfinance,Microfinance Index
+GBLBSP,Grameen Bikas Lagubitta Bittiya Sanstha Limited (Promoter Share),14,Promotor Share,
+GCIL,Ghorahi Cement Industry Limited,8,Manufacturing,Manufacturing And Processing
+GFCL,Goodwill Finance Co. Ltd.,3,Finance,Finance Index
+GFCLPO,Goodwill Finance Company Limited Promoter Share,14,Promotor Share,
+GGBSL,Ghodighoda Laghubitta Bittiya Sanstha Ltd.,9,Microfinance,Microfinance Index
+GHL,Ghalemdi Hydro Limited,5,Hydropower,HydroPower Index
+GIBF1,Global IME Balanced Fund-1,13,Mutual Fund,Mutual Fund
+GIC,General Insurance Company Nepal Ltd,10,Non-Life Insurance,Non Life Insurance
+GILB,Global IME Laghubitta Bittiya Sanstha Ltd.,9,Microfinance,Microfinance Index
+GILBPO,Global IME Laghubitta Bittiya Sanstha Ltd. Promoter Share,14,Promotor Share,
+GIMES1,Global IME Samunnat Scheme-1,13,Mutual Fund,Mutual Fund
+GLBSL,Gurans Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+GLBSLP,Gurans Laghubitta Bittiya Sanstha Limited Promoter Share,0,Others,Others Index
+GLH,Greenlife Hydropower Limited,5,Hydropower,HydroPower Index
+GLICL,Gurans Life Insurance Company Ltd.,7,Life Insurance,Life Insurance
+GLICLP,Gurans Life Insurance Company Ltd. Promoter Share,0,Promotor Share,
+GMFBS,Ganapati Microfinance Bittiya Sanstha Ltd,9,Microfinance,Microfinance Index
+GMFBSP,Ganapati Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+GMFIL,Guheshowori Merchant Bank & Finance Co. Ltd.,3,Finance,Finance Index
+GMFILP,Guheyshwori Merchant & Finance Ltd. Promoter Share,0,Promotor Share,
+GMFILPO,Guheswori Merchant Banking & Finance Ltd. Promoter,14,N/A,
+GMLI,Guardian Micro-Life Insurance Limited,7,Life Insurance,Life Insurance
+GRANDP,Grand Bank Nepal Limited Promoter,14,N/A,
+GRDBL,Green Development Bank Ltd.,2,Dev Banks,Development Bank Index
+GRDBLP,Green Development Bank Ltd. Promoter Share,14,Promotor Share,
+GSY,Garima Samriddhi Yojana,13,Mutual Fund,Mutual Fund
+GSYA,Garima Subarna Yojana,13,Mutual Fund,Mutual Fund
+GUFL,Gurkhas Finance Ltd.,3,Finance,Finance Index
+GUFLPO,Gurkhas Finance Limited Promoter Share,14,Promotor Share,
+GVL,Green Ventures Limited,5,Hydropower,HydroPower Index
+GWFD83,12% Goodwill finance Debenture 2083,15,Corporate Debenture,
+H8020,Himalayan 80-20,13,Mutual Fund,Mutual Fund
+HAMAPO,Hama Merchant & Finance Ltd. Promoter,14,N/A,
+HATHPO,Hathway Finance Company Limited Promoter,14,N/A,
+HATHY,Hathway Investment Nepal Limited,6,Investment,Investment
+HBL,Himalayan Bank Limited,1,Banking,Banking SubIndex
+HBLB86,"Himalayan Bank Limited Bond, 2086",15,N/A,
+HBLD83,10% Himalayan Bank Ltd. Debenture 2083,15,N/A,
+HBLD86,"Himalayan Bank Limited Bond, 2086",15,Corporate Debenture,
+HBLPO,Himalayan Bank Limited Promoter Share,14,Promotor Share,
+HDHPC,Himal Dolakha Hydropower Company Limited,5,Hydropower,HydroPower Index
+HDL,Himalayan Distillery Limited,8,Manufacturing,Manufacturing And Processing
+HEI,Himalayan Everest Insurance Limited,10,Non-Life Insurance,Non Life Insurance
+HEIP,Himalayan Everest Insurance Limited Promoter,14,Promotor Share,
+HFIN,Hotel Forest Inn Limited,4,Hotels & Tourism,Hotels And Tourism
+HGI,Himalayan General Insurance Co. Ltd,10,Non-Life Insurance,Non Life Insurance
+HHL,Himalayan Hydropower Limited,5,Hydropower,HydroPower Index
+HIDCL,Hydorelectricity Investment and Development Company Ltd,6,Investment,Investment
+HIDCLP,Hydroelectricity Investment and Development Company Limited Promoter Share,14,Promotor Share,
+HIMHL,Him Parbat Hydro Limited,5,Hydropower,HydroPower Index
+HIMSTAR,Him Star Urja Company Limited,5,Hydropower,HydroPower Index
+HLBSL,Himalayan Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+HLBSLP,Himalayan Laghubitta Bittiya Sanstha Promoter,14,Promotor Share,
+HLI,Himalayan Life Insurance Limited,7,Life Insurance,Life Insurance
+HLICF,HLI Large Cap Fund,13,Mutual Fund,Mutual Fund
+HLIPO,Himalayan Life Insurance Limited Promoter Share,14,Promotor Share,
+HOTELIND,Hotels,0,N/A,
+HOTELS,Hotels,0,N/A,
+HPPL,Himalayan Power Partner Ltd.,5,Hydropower,HydroPower Index
+HRL,Himalayan Reinsurance Limited,11,Others,Others Index
+HRLP,Himalayan Reinsurance Limited Promoter,0,Promotor Share,
+HURJA,Himalaya Urja Bikas Company Limited,5,Hydropower,HydroPower Index
+HYDRO,Hydropower,0,N/A,
+HYDROPOWIND,Hydro,0,N/A,
+ICFC,ICFC Finance Limited,3,Finance,Finance Index
+ICFCD83,12% ICFC Finance Limited Debenture 2083,15,Corporate Debenture,
+ICFCD88,9% ICFC Finance Limited Debenture-2088,0,Corporate Debenture,
+ICFCD89,8% ICFC Finance Limited Debenture 2089,15,N/A,
+ICFCPO,ICFC Finance Limited Promotor Share,14,Promotor Share,
+IDBLPO,Infrastructure Development Bank Ltd. Promoter,14,N/A,
+IGI,IGI Prudential Insurance Company Limited,10,Non-Life Insurance,Non Life Insurance
+IGIL,IME General Insurance Company,10,Non-Life Insurance,Non Life Insurance
+IGIPO,IGI Prudential insurance Limited Promoter Share,14,Promotor Share,
+IHL,Ingwa Hydropower Limited,5,Hydropower,HydroPower Index
+ILBS,Infinity Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+ILBSP,Infinity Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+ILI,IME Life Insurance Company Limited,7,Life Insurance,Life Insurance
+ILIP,IME Life Insurance Company Limited Promoter Share,14,Promotor Share,
+INDBLP,International Development Bank Ltd Promoter,14,N/A,
+INDBPO,Innovative Development Bank Ltd. Promoter,14,N/A,
+INVESTMENT,Investment,0,N/A,
+INVIDX,Investment,0,N/A,
+JALPA,Jalpa Samudayik Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+JALPAP,Jalpa Samudayik Laghubitta Sanstha Limited Promoter,14,N/A,
+JBBD87,Jyoti Bikash Bank Bond 2087,0,Corporate Debenture,
+JBBL,Jyoti Bikas Bank Limited,2,Dev Banks,Development Bank Index
+JBBLPO,Jyoti Bikash Bank Ltd. Promoter Share,14,Promotor Share,
+JBLB,Jeevan Bikas Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+JBLBP,Jeevan Bikas Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+JFL,Janaki Finance Ltd.,3,Finance,Finance Index
+JFLPO,Janaki Finance Limited Promoter Share,14,Promotor Share,
+JHAPA,Jhapa Energy Limited,11,Others,Others Index
+JHBLPO,Jhimruk Bikas Bank Ltd. Promoter,14,N/A,
+JLI,Jyoti Life Insurance Ltd,7,Life Insurance,Life Insurance
+JOSHI,Joshi Hydropower Development Company Ltd,5,Hydropower,HydroPower Index
+JSLBB,Janautthan Samudayic Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+JSLBBP,Janautthan Samudayic Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+KAFILPO,Kaski Finance Limited Promoter,14,N/A,
+KAHL,Kalanga Hydro Limited,5,Hydropower,HydroPower Index
+KBL,Kumari Bank Limited,1,Banking,Banking SubIndex
+KBLD86,10.25% Kumari Bank Debenture 2086,15,Corporate Debenture,
+KBLD89,11% KBL Debenture 2089,15,Corporate Debenture,
+KBLD90,10% KBL Debenture 2090,15,Corporate Debenture,
+KBLPO,Kumari Bank Limited Promotor Share,14,Promotor Share,
+KBSH,Kutheli Bukhari Small Hydropower Limited,5,Hydropower,HydroPower Index
+KCDLP,Kalinchowk Development Bank Ltd. Promoter,14,N/A,
+KDBLPO,Kasthamandap Development Bank Limited Promoter,14,N/A,
+KDBY,Kumari Dhanabriddhi Yojana,13,Mutual Fund,Mutual Fund
+KDL,Kalinchowk Darshan Limited,4,Hotels & Tourism,Hotels And Tourism
+KDLP,KALINCHOWK DARSHAN LIMITED Promoter,14,N/A,
+KEF,Kumari Equity Fund,13,Mutual Fund,Mutual Fund
+KHPL,Kalinchock Hydropower Limited,5,Hydropower,HydroPower Index
+KKBLPO,Kakre Bihar Bikash Bank Ltd Promoter,14,N/A,
+KKHC,Khanikhola Hydropower Co. Ltd.,5,Hydropower,HydroPower Index
+KLBS,Khaptad Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+KLBSL,Kisan Lagubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+KLBSLP,Kisan Lagubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+KMCDB,Kalika Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+KMCDBP,Kalika Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+KMFL,Kisan Microfinance Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+KPCL,Kalika power Company Ltd,5,Hydropower,HydroPower Index
+KPCLPO,Kalika Power Company Limited Promoter Share,0,Promotor Share,
+KPL,Kantipur Pharmaceuticals Lab Limited,8,Manufacturing,Manufacturing And Processing
+KRBL,Karnali Development Bank Limited,2,Dev Banks,Development Bank Index
+KRBLPO,Karnali Development Bank Limited Promoter Share,14,Promotor Share,
+KSBBL,Kamana Sewa Bikas Bank Limited,2,Dev Banks,Development Bank Index
+KSBBLD2087,9% KSBBL Debenture 2087,15,N/A,
+KSBBLD87,9% Kamana Sewa Bikas Bank Limited Debenture 2087,0,Corporate Debenture,
+KSBBLP,Kamana Sewa Bikas Bank Limited Promoter Share,14,Promotor Share,
+KSBBLPNP,KSBBL 9% Perpetual Non-Cumulative Preference Share,16,N/A,
+KSLY,Kumari Sunaulo Lagani Yojana,13,Mutual Fund,Mutual Fund
+KSY,Kumari Sabal Yojana,13,Mutual Fund,Mutual Fund
+LBBL,Lumbini Bikas Bank Ltd.,2,Dev Banks,Development Bank Index
+LBBLD89,11% L.B.B.L. Debenture 2089,15,Corporate Debenture,
+LBBLPO,Lumbini Bikas Bank Ltd. Promoter Share,14,Promotor Share,
+LBL,Laxmi Bank Limited,1,Banking,Banking SubIndex
+LBLD86,10% Laxmi Bank Debenture 2086,15,Corporate Debenture,
+LBLD88,8.5% Laxmi Bank Debenture 2088,15,Corporate Debenture,
+LBLPO,Laxmi Bank Limited Promoter Share,0,Promotor Share,
+LEC,Liberty Energy Company Limited,5,Hydropower,HydroPower Index
+LEMF,Laxmi Equity Fund,13,Mutual Fund,Mutual Fund
+LFCLPO,Lumbini Finance Ltd. Promoter,14,N/A,
+LGIL,Lumbini General Insurance Co. Ltd.,10,Non-Life Insurance,Non Life Insurance
+LICN,Life Insurance Co. Nepal,7,Life Insurance,Life Insurance
+LICNPO,Life Insurance Co. Nepal Promoter Share,14,Promotor Share,
+LIFEINSU,Life Insurance,0,N/A,
+LIFEINSUIND,Life Insurance,0,N/A,
+LLBS,Laxmi Laghubitta Bittiya Sanstha Ltd.,9,Microfinance,Microfinance Index
+LLBSPO,Laxmi Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+LSD92,7% Laxmi Sunrise Debenture 2092,15,Corporate Debenture,
+LSH12,LS Horizon 12,13,Mutual Fund,Mutual Fund
+LSL,Laxmi Sunrise Bank Limited,1,Banking,Banking SubIndex
+LSLPO,Laxmi Sunrise Bank Limited Promoter Share,14,Promotor Share,
+LUBLPO,Lumbini Bank Limited,14,N/A,
+LUK,Laxmi unnati Kosh,13,Mutual Fund,Mutual Fund
+LVF1,Laxmi Value Fund - 1,13,Mutual Fund,Mutual Fund
+LVF2,Laxmi Value Fund 2,13,Mutual Fund,Mutual Fund
+MABEL,Mabilung Energy Limited,5,Hydropower,HydroPower Index
+MAKAR,Makar Jitumaya Suri Hydropower Limited,5,Hydropower,HydroPower Index
+MANDU,Mandu Hydropower Ltd.,5,Hydropower,HydroPower Index
+MANUFACTURE,Manufacturing,0,N/A,
+MANUFACTUREIND,Manufacturing,0,N/A,
+MATRI,Matribhumi Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+MATRIP,Matribhumi Lagubitta Bittiya Sanstha Limited Promoter,0,Promotor Share,
+MBBLPO,Mahakali Bikas Bank Limited Promoter,14,N/A,
+MBJC,Madhya Bhotekoshi Jalavidyut Company Limited,5,Hydropower,HydroPower Index
+MBL,Machhapuchchhre Bank Limited,1,Banking,Banking SubIndex
+MBLD2085,10.25% Machhapuchhre Bank Debenture 2085,15,Corporate Debenture,
+MBLD87,8.50% Machhapuchchhre Debenture 2087,15,Corporate Debenture,
+MBLEF,MBL Equity Fund,13,Mutual Fund,Mutual Fund
+MBLPNP,8.25% Machhapuchchhre Perpetual Non Cumulative Preference Share,16,N/A,
+MBLPO,Machhapuchchhre Bank Limited Promotor Share,14,Promotor Share,
+MCHL,Menchhiyam Hydropower Limited,5,Hydropower,HydroPower Index
+MDB,Miteri Development Bank Limited,2,Dev Banks,Development Bank Index
+MDBLPO,Mahalaxmi Bikas Bank Ltd. Promoter,14,N/A,
+MDBPO,Miteri Development Bank Limited Promoter Share,14,Promotor Share,
+MEGA,Mega Bank Nepal Ltd.,1,Banking,Banking SubIndex
+MEHL,Manakamana Engineering Hydropower Limited,5,Hydropower,HydroPower Index
+MEL,Modi Energy Limited,5,Hydropower,HydroPower Index
+MEN,Mountain Energy Nepal Limited,5,Hydropower,HydroPower Index
+MEPDL,Mount Everest Power Development Limited,5,Hydropower,HydroPower Index
+MERO,Meromicrofinance Laghubitta Bittiya Sanstha Ltd.,9,Microfinance,Microfinance Index
+MEROPO,Meromicrofinance Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+MFIL,Manjushree Finance Ltd.,3,Finance,Finance Index
+MFILPO,Manjushree Finance Limited Promoter Share,14,Promotor Share,
+MFLD85,9.5% Manjushree Finance Limited Debenture 2085,15,Corporate Debenture,
+MFLPO,Maha Laxmi Finance Ltd. Promoter,14,N/A,
+MHCL,Molung Hydropower Company Limited,5,Hydropower,HydroPower Index
+MHL,Mandakini Hydropower Limited,5,Hydropower,HydroPower Index
+MHNL,Mountain Hydro Nepal Limited,5,Hydropower,HydroPower Index
+MICROFINANCE,Microfinance,0,N/A,
+MICROFININD,Microfinance,0,N/A,
+MKCL,Muktinath Krishi Company Limited,11,Others,Others Index
+MKHC,Maya Khola Hydropower Company Limited,5,Hydropower,HydroPower Index
+MKHL,Mai Khola Hydropower Limited,5,Hydropower,HydroPower Index
+MKJC,Mailung Khola Jal Vidhyut Company Limited,5,Hydropower,HydroPower Index
+MKLB,Manakamana Smart Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+MKLBP,Manakamana Smart Laghubitta Bittiya Sanstha Limited Promoter,14,N/A,
+MLBBL,Mithila Laghubitta Bittiya Sanstha Ltd.,9,Microfinance,Microfinance Index
+MLBBLP,Mithila Laghubitta Bikas Bank Limited Promoter Share,14,Promotor Share,
+MLBL,Mahalaxmi Bikas Bank Ltd.,2,Dev Banks,Development Bank Index
+MLBLD89,11% Mahalaxmi Debenture-2089,15,Corporate Debenture,
+MLBLPO,Mahalxmi Bikas Bank Ltd. Promotor Share,0,Promotor Share,
+MLBS,Manushi Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+MLBSL,Mahila Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+MLBSLP,Mahila Lagubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+MLBSP,Manushi Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+MMDBLP,Mount Makalu Development Bank Ltd. Promoter,14,N/A,
+MMF1,Mega Mutual Fund-1,13,Mutual Fund,Mutual Fund
+MMFDB,Mirmire Microfinance Development Bank Ltd.,9,Microfinance,Microfinance Index
+MMFDBP,Mirmire Laghubitta Bittiya Sanstha Ltd. Promoter Share,14,Promotor Share,
+MMKJL,Mathillo Mailun Khola Jalvidhyut Limited,5,Hydropower,HydroPower Index
+MNBBL,Muktinath Bikas Bank Ltd.,2,Dev Banks,Development Bank Index
+MNBBLP,Muktinath Bikas Bank Limited Promoter Share,14,Promotor Share,
+MND84,8.75% Muktinath Debenture/Rinpatra 2084/85,0,Corporate Debenture,
+MND8485,Muktinath Debenture 2084/85,15,N/A,
+MNMF1,Muktinath Mutual Fund 1,13,Mutual Fund,Mutual Fund
+MNMF2,MUKTINATH MUTUAL FUND 2,13,Mutual Fund,Mutual Fund
+MPFL,Multipurpose Finance Company Limited,3,Finance,Finance Index
+MPFLPO,Multipurpose Finance Company Limited Promoter Share,14,Promotor Share,
+MSBBLP,Manaslu Bikas Bank Ltd. Promoter,14,N/A,
+MSHL,Mid-Solu Hydropower Limited,5,Hydropower,HydroPower Index
+MSIP,Machhapuchchhre SIP Yojana,13,Mutual Fund,Mutual Fund
+MSLB,Mahuli Laghubitta Bittiya Sanstha Ltd.,9,Microfinance,Microfinance Index
+MSLBP,Mahuli Laghubitta Bittiya Sanstha Ltd Promoter,14,Promotor Share,
+MTBL,Matribhumi Development Bank Ltd.,2,Dev Banks,Development Bank Index
+MUTUAL,Mutual Fund,0,N/A,
+MUTUALIND,Mutual Fund,0,N/A,
+NABBC,Narayani Development Bank Limited,2,Dev Banks,Development Bank Index
+NABBCP,Narayani Development Bank Limited Promoter,14,Promotor Share,
+NABBPO,Nepal Aawas Finance Limited Promoter,14,N/A,
+NABIL,Nabil Bank Limited,1,Banking,Banking SubIndex
+NABILD2089,7% Nabil Debenture 2089,15,Corporate Debenture,
+NABILD87,9% Nabil Debenture 2087,15,Corporate Debenture,
+NABILP,NABIL Bank Limited Promotor Share,1,Promotor Share,
+NABILPNP,Nabil 8% Perpetual Non Cumulative Preference Share,16,N/A,
+NADDF,Nic Asia Dynamic Debt Fund,13,Mutual Fund,Mutual Fund
+NADEP,Nadep Laghubitta Bittiya Sanstha Ltd.,9,Microfinance,Microfinance Index
+NADEPP,Nadep Laghubitta Bittiya Sanstha Ltd. Promoter Share,14,Promotor Share,
+NAGRO,Nepal Agro Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+NBB,Nepal Bangladesh Bank Limited,1,Banking,Banking SubIndex
+NBBD2085,10.25% NBB Debenture 2085,15,Corporate Debenture,
+NBF1,Nabil Balanced Fund-1,13,Mutual Fund,Mutual Fund
+NBF2,NABIL BALANCED FUND-2,13,Mutual Fund,Mutual Fund
+NBF3,Nabil Balanced Fund-3,13,Mutual Fund,Mutual Fund
+NBL,Nepal Bank Limited,1,Banking,Banking SubIndex
+NBLD82,10% Nabil Debenture 2082,15,Corporate Debenture,
+NBLD85,8% Nabil Debenture 2085,15,Corporate Debenture,
+NBLD87,8.5% Nepal Bank Debenture 2087,15,Corporate Debenture,
+NBLP,Nepal Bank Limited Promoter,14,N/A,
+NBR2087,8.5% Nepal Bank Rinpatra 2087,0,Corporate Debenture,
+NBSLPO,Namaste Bittiya Sanstha Ltd. Promoter,14,N/A,
+NCCB,Nepal Credit And Commercial Bank Limited,1,Banking,Banking SubIndex
+NCCD86,9.5% NCC Debenture 2086,15,Corporate Debenture,
+NCMPO,NIDC Capital Markets Ltd. Promoter,14,N/A,
+NEF,Nabil Equity Fund,13,Mutual Fund,Mutual Fund
+NEFLPO,Nepal Express Finance Ltd. Promoter,14,N/A,
+NEPSE,Nepse,0,N/A,
+NESDO,NESDO Sambridha Laghubitta Bittiye Sanstha Limited,9,Microfinance,Microfinance Index
+NESDOP,NESDO Sambridha Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+NFCF,Nabil Flexi Cap Fund,13,Mutual Fund,Mutual Fund
+NFS,Nepal Finance Ltd.,3,Finance,Finance Index
+NFSPO,Nepal Finance Ltd. Promoter Share,14,Promotor Share,
+NGF,Nabil Growth Fund,13,Mutual Fund,Mutual Fund
+NGPL,Ngadi Group Power Ltd.,5,Hydropower,HydroPower Index
+NHDL,Nepal Hydro Developers Ltd.,5,Hydropower,HydroPower Index
+NHPC,National Hydro Power Company Limited,5,Hydropower,HydroPower Index
+NI31,NI 31,13,Mutual Fund,Mutual Fund
+NIBD2082,10.5% Nepal Investment Bank Debenture 2082,15,N/A,
+NIBD2084,8.5% Nepal Investment Bank Bond,0,Corporate Debenture,
+NIBD84,8.5% Nepal Investment Bank Debenture 2084,15,Corporate Debenture,
+NIBLGF,NIBL Growth Fund,13,Mutual Fund,Mutual Fund
+NIBLPF,NIBL Pragati Fund,13,Mutual Fund,Mutual Fund
+NIBLSF,NIBL Sahabhagita Fund,13,Mutual Fund,Mutual Fund
+NIBLSTF,NIBL Stable Fund,13,Mutual Fund,Mutual Fund
+NIBSF1,NIBL Samriddhi Fund 1,13,Mutual Fund,Mutual Fund
+NIBSF2,NIBL Samriddhi Fund 2,13,Mutual Fund,Mutual Fund
+NICA,NIC Asia Bank Ltd.,1,Banking,Banking SubIndex
+NICAD2091,7% NIC Asia Debenture 2091,0,Corporate Debenture,
+NICAD8182,9% NIC Asia Debenture 2081/82,15,N/A,
+NICAD8283,11% NIC Asia Debenture 2082/83,15,N/A,
+NICAD85,NIC Asia Debenture 2085/86,0,Corporate Debenture,
+NICAP,NIC Asia Bank Limted Promoter Share,14,Promotor Share,
+NICBF,NIC Asia Balanced Fund,13,Mutual Fund,Mutual Fund
+NICD8384,10.25% NIC Asia Debenture 2083/84,15,N/A,
+NICD88,8.5% NIC Asia Rinpatra 2088,15,Corporate Debenture,
+NICEF,NIC ASIA Equity Opportunity Fund,13,Mutual Fund,Mutual Fund
+NICELIS,NIC Asia Equity Linked Investment Scheme,0,Mutual Fund,Mutual Fund
+NICFC,NIC ASIA Flexi CAP Fund,13,Mutual Fund,Mutual Fund
+NICGF,NIC Asia Growth Fund,13,Mutual Fund,Mutual Fund
+NICGF2,NIC Asia Growth Fund-2,13,Mutual Fund,Mutual Fund
+NICL,Nepal Insurance Co. Ltd.,10,Non-Life Insurance,Non Life Insurance
+NICLBSL,NIC Asia Laghubitta Biitiya Sanstha Limited,9,Microfinance,Microfinance Index
+NICLBSLP,NIC ASIA Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+NICLPO,Nepal Insurance Co. Ltd Promoter Share,14,Promotor Share,
+NICSF,NIC Asia Select - 30 (Index Fund),13,Mutual Fund,Mutual Fund
+NIFRA,Nepal Infrastructure Bank Limited,6,Investment,Investment
+NIFRAGED,Nifra Green Energy Debenture 6% - 2088/89,0,Corporate Debenture,
+NIFRAP,Nepal Infrastructure Bank Limited Promoter,0,Promotor Share,
+NIFRAUR85,Nifra Urja 7% -2085/86,0,Corporate Debenture,
+NIFRAUR8586,NIFRA Uraj Rinpatra7%-2085/86,15,N/A,
+NIL,Neco Insurance Co. Ltd.,10,Non-Life Insurance,Non Life Insurance
+NILPO,Neco Insurace Co. Ltd. Promoter,14,Promotor Share,
+NIMB,Nepal Investment Mega Bank Limited,1,Banking,Banking SubIndex
+NIMBD90,10% NIMB Debenture 2090,15,Corporate Debenture,
+NIMBPO,Nepal Investment Mega Bank Ltd. Promoter Share,14,Promotor Share,
+NLBBL,Nerude Laghubita Bikas Bank Limited,9,Microfinance,Microfinance Index
+NLBBLP,Nerude Laghubita Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+NLG,NLG Insurance Company Ltd.,10,Non-Life Insurance,Non Life Insurance
+NLGPO,NLG Insurance Company Ltd. Promoter Share,14,Promotor Share,
+NLIC,Nepal Life Insurance Co. Ltd.,7,Life Insurance,Life Insurance
+NLICL,National Life Insurance Co. Ltd.,7,Life Insurance,Life Insurance
+NLICLP,National Life Insurance Co. Ltd. Promoter Share,14,Promotor Share,
+NLICP,Nepal Life Insurance Co. Ltd. Promoter,14,N/A,
+NLO,Nepal Lube Oil Limited,8,Manufacturing,Manufacturing And Processing
+NMB,NMB Bank Limited,1,Banking,Banking SubIndex
+NMB50,NMB 50,13,Mutual Fund,Mutual Fund
+NMBD2085,10% NMB DEBENTURE 2085,15,Corporate Debenture,
+NMBD87,8.50% NMB Rinpatra 2087/88,0,Corporate Debenture,
+NMBD8788,NMB Debenture 8.50% - 2087/88,15,N/A,
+NMBD89,NMB Debenture 10.75%-2089/2090,0,Corporate Debenture,
+NMBD8990,NMB Debenture 10.75%-2089/90,15,N/A,
+NMBEB9293,NMB Energy Bond 4% - 2092/93,15,N/A,
+NMBHF1,NMB Hybrid Fund L-1,13,Mutual Fund,Mutual Fund
+NMBHF2,NMB Hybrid Fund L-II,13,Mutual Fund,Mutual Fund
+NMBMF,NMB Laghubitta Bittiya Sanstha Ltd.,9,Microfinance,Microfinance Index
+NMBMFP,NMB Microfinance Bittiya Sanstha Ltd. Promoter Share,14,Promotor Share,
+NMBPNP,NMB Perpetual Non-Cumulative 8.25% Preference Share,16,N/A,
+NMBPO,NMB Bank Limited Promoter Share,14,Promotor Share,
+NMBSBF,NMB Saral Bachat Fund - E,13,Mutual Fund,Mutual Fund
+NMBSBFE,NMB Saral Bachat Fund-E,0,Mutual Fund,Mutual Fund
+NMBSEL,NMB Securities Limited,0,Tradings,Trading Index
+NMBSF1,NMB Sulav Investment Fund-1,13,Mutual Fund,Mutual Fund
+NMBUR93,4% NMB Urja Rinpatra (Energy Bond II) 4%-2093/94,0,Corporate Debenture,
+NMBUR9394,NMB Energy Bond 4% - 2093/94,15,N/A,
+NMFBS,National Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+NMFBSP,National Laghubitta Bittiya Sanstha Ltd. Promoter,14,Promotor Share,
+NMIC,Nepal Micro Insurance Co. Ltd.,10,Non-Life Insurance,Non Life Insurance
+NMICP,Nepal Micro Insurance Company Limited Promoter Share,0,Promotor Share,
+NMLBBL,Nerude Mirmire Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+NMLBBLP,Nerude Mirmire Laghubitta Bittiya Sanstha Limited Promoter Share,0,Promotor Share,
+NNFCPO,Narayani National Finance Limited Promoter,14,N/A,
+NONLIFEIND,Non Life,0,N/A,
+NONLIFEINSU,NonLife,0,N/A,
+NRBBR2067GA,Bikash Rinpatra 2067 Ga,0,Government Bond,
+NRBBR2067KA,Bikash Rinpatra 2067 Ka,0,Government Bond,
+NRBBR2067KHA,Bikash Rinpatra 2067 Kha,0,Government Bond,
+NRBBR2069,Bikash Rinpatra 2069,0,Government Bond,
+NRBBR2071KA,Bikash Rinpatra 2071 Ka,0,Government Bond,
+NRBBR2071KHA,Bikash Rinpatra 2071 Kha,0,Government Bond,
+NRBBR2072,Bikash Rinpatra 2072,0,Government Bond,
+NRBBR2072KA,Bikash Rinpatra 2072 Ka,0,Government Bond,
+NRBBR2073,Bikash Rinpatra 2073 Ka,0,Government Bond,
+NRBBR2075,Bikash Rinpatra 2075,0,Government Bond,
+NRBBR2075KA,Bikash Rinpatra 2075 Ka,0,Government Bond,
+NRBBR2076,Bikash Rinpatra 2076,0,Government Bond,
+NRBBR2076GA,Bikash Rinpatra 2076 Ga,0,Government Bond,
+NRBBR2076KA,Bikash Rinpatra 2076 Ka,0,Government Bond,
+NRBBR2076KHA,Bikash Rinpatra 2076 Kha,0,Government Bond,
+NRBBR2083GHA,Nepal Rastra Bank Bikash Rinpatra 2083 Gha,0,Government Bond,
+NRBBR2085GHA,Bikash Rinpatra 2085 Gha,0,Government Bond,
+NRIC,Nepal Re-Insurance Company Limited,11,Others,Others Index
+NRICP,Nepal Reinsurance Company Limited Promoter Share,14,Promotor Share,
+NRM,Nepal Republic Media Limited,11,Others,Others Index
+NRN,NRN Infrastructure and Development Limited,6,Investment,Investment
+NSEWA,Nepal Seva Laghubitta Bittiya Sanstha Ltd.,9,Microfinance,Microfinance Index
+NSIF2,NMB Sulav Investment Fund - 2,13,Mutual Fund,Mutual Fund
+NSLB,Naya Sarathi Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+NSMPO,Nepal Share Markets Ltd. Promoter,14,N/A,
+NSY,Nepal Life Samriddhi Lagani Yojana,13,Mutual Fund,Mutual Fund
+NTC,Nepal Doorsanchar Comapany Limited,11,Others,Others Index
+NUBL,Nirdhan Utthan Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+NUBLPO,Nirdhan Utthan Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+NWCL,Nepal Warehousing Company Limited,11,Others,Others Index
+NYADI,Nyadi Hydropower Limited,5,Hydropower,HydroPower Index
+OFLPO,Om Finance Ltd. Promoter,14,N/A,
+OHL,Oriental Hotels Limited,4,Hotels & Tourism,Hotels And Tourism
+OMPL,Om Megashree Pharmaceuticals Limited,8,Manufacturing,Manufacturing And Processing
+OTHERS,Others,0,N/A,
+OTHERSIND,Others,0,N/A,
+PADBLP,Pacific Development Bank Limited Promoter,14,N/A,
+PBD84,10.15% Prime Debenture 2084,0,Corporate Debenture,
+PBD85,8.75% Prime Commercial Bank Debenture 2085,15,Corporate Debenture,
+PBD88,10% Prime Debenture 2088,15,Corporate Debenture,
+PBD93,6.25% Prime Bank Debenture 2093,15,N/A,
+PBLD84,10% Prabhu Bank Debenture 2084,14,Corporate Debenture,
+PBLD86,10.25% Prabhu Bank Debenture 2086,15,Corporate Debenture,
+PBLD87,8.5% Prabhu Bank Debenture 2087,15,Corporate Debenture,
+PCBL,Prime Commercial Bank Ltd.,1,Banking,Banking SubIndex
+PCBLP,Prime Commercial Bank Limited Promoter Share,14,Promotor Share,
+PCIL,Palpa Cement Industries Limited,8,Manufacturing,Manufacturing And Processing
+PDD84,10.15% Prime Debenture 2084,15,N/A,
+PFCPO,Paschimanchal Finance Co. Ltd.Promoter,14,N/A,
+PFILPO,Prudential Finance Company Limited Promoter,14,N/A,
+PFL,Pokhara Finance Ltd.,3,Finance,Finance Index
+PFLBSP,Patan Finance Limited Promoter,14,N/A,
+PFLPO,Pokhara Finance Company Limited Promoter Share,14,Promotor Share,
+PHCL,Peoples Hydropower Company Limited,5,Hydropower,HydroPower Index
+PIC,Premier Insurance Co. Ltd.,10,Non-Life Insurance,Non Life Insurance
+PICL,Prudential Insurance Co. Ltd.,10,Non-Life Insurance,Non Life Insurance
+PLI,Prabhu Life Insurance Limited,7,Life Insurance,Life Insurance
+PLIC,Prime Life Insurance Company Limited,7,Life Insurance,Life Insurance
+PMHPL,Panchakanya Mai Hydropower Ltd,5,Hydropower,HydroPower Index
+PMLI,Prabhu Mahalaxmi Life Insurance Limited,7,Life Insurance,Life Insurance
+PMLIP,Prabhu Mahalaxmi Life Insurance Limited promotor,14,Promotor Share,
+PPCL,Panchthar Power Company Limited,5,Hydropower,HydroPower Index
+PPL,People's Power Limited,5,Hydropower,HydroPower Index
+PRDBLP,Professional Diyalo Bikas Bank Ltd.	 Promoter,14,N/A,
+PREFERENCE,Preference Shares,0,N/A,
+PREFERENCESHARES,Preference Shares,0,N/A,
+PRIN,Prabhu Insurance Ltd.,10,Non-Life Insurance,Non Life Insurance
+PRINPO,Prabhu Insurance Company Ltd. Promoter,14,Promotor Share,
+PROFL,Progressive Finance Limited,3,Finance,Finance Index
+PROFLP,Progressive Finance Limited Promoter Share,14,Promotor Share,
+PROMOTER,Promoter,0,N/A,
+PRSF,Prabhu Smart Fund,13,Mutual Fund,Mutual Fund
+PRVU,Prabhu Bank Limited,1,Banking,Banking SubIndex
+PRVUPO,Prabhu Bank Limited Promoter Share,14,Promotor Share,
+PSDBLP,Civil Bank Ltd Promoter,14,N/A,
+PSF,Prabhu Select Fund,13,Mutual Fund,Mutual Fund
+PSIS,Prabhu Systematic Investment Scheme,13,Mutual Fund,Mutual Fund
+PURE,Pure Energy Ltd.,11,Others,Others Index
+RADHI,Radhi Bidyut Company Ltd,5,Hydropower,HydroPower Index
+RAWA,Rawa Energy Development Limited,5,Hydropower,HydroPower Index
+RBB,Rastriya Banijya Bank Limited,1,Banking,Banking SubIndex
+RBBBLP,Raptibheri Bikas Bank Ltd. Promoter,14,N/A,
+RBBD2088,7% RBBL Debenture 2088,0,Corporate Debenture,
+RBBD83,8.5% RBBL Debenture 2083,15,Corporate Debenture,
+RBBD89,6% RBBL Debenture 2089,15,Corporate Debenture,
+RBBF40,RBB FOCUS 40,13,Mutual Fund,Mutual Fund
+RBCL,Rastriya Beema Company Limited,10,Non-Life Insurance,Non Life Insurance
+RBCLPO,Rastriya Beema Company Limited Promoter Share,14,Promotor Share,
+REDBLP,Reliable Development Bank Limited Promoter,14,N/A,
+RFPL,River Falls Power Limited,5,Hydropower,HydroPower Index
+RHGCL,Rapti Hydro and General Construction Limited,5,Hydropower,HydroPower Index
+RHPC,Ridi Hydropower Development Company Ltd.,5,Hydropower,HydroPower Index
+RHPL,RASUWAGADHI HYDROPOWER COMPANY LIMITED,5,Hydropower,HydroPower Index
+RIDI,Ridi Power Company Limited,5,Hydropower,HydroPower Index
+RLEL,Ridge Line Energy Limited,5,Hydropower,HydroPower Index
+RLFL,Reliance Finance Ltd.,3,Finance,Finance Index
+RLFLPO,Reliance Finance Limited Promoter Share,14,Promotor Share,
+RLI,Reliance Life Insurance Limited,7,Life Insurance,Life Insurance
+RMDC,RMDC Laghubitta Bittiya Sanstha Ltd.,9,Microfinance,Microfinance Index
+RMF1,RBB Mutual Fund 1,13,Mutual Fund,Mutual Fund
+RMF2,RBB Mutual Fund 2,13,Mutual Fund,Mutual Fund
+RNLI,Reliable Nepal Life Insurance Limited,7,Life Insurance,Life Insurance
+RNLIP,Reliable Nepal Life Insurance Limited Promoter,0,Promotor Share,
+RRHP,Rairang Hydropower Development Company Ltd.,5,Hydropower,HydroPower Index
+RSDC,RSDC Laghubitta Bittiya Sanstha Ltd.,9,Microfinance,Microfinance Index
+RSDCP,RSDC Laghubitta Bittiya Sanstha Ltd. Promoter Share,14,Promotor Share,
+RSML,Reliance Spinning Mills Limited,8,Manufacturing,Manufacturing And Processing
+RSY,Reliable Samriddhi Yojana,13,Mutual Fund,Mutual Fund
+RSY2,Reliable Samriddhi Yojana-2,13,Mutual Fund,Mutual Fund
+RULB,Rastra Utthan Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+RURU,Ru Ru Jalbidhyut Pariyojana Limited,5,Hydropower,HydroPower Index
+SABBL,Salapa Bikas Bank Limited,2,Dev Banks,Development Bank Index
+SABBLP,Salapa Bikas Bank Limited Promoter Share,0,Promotor Share,
+SABSL,SABAIKO LAGHUBITTA BITTIYA SANSTHA LIMITED,9,Microfinance,Microfinance Index
+SABSLP,Sabaiko Laghubitta Bittiya Sanstha Limited Promoter,14,N/A,
+SADBL,Shangrila Development Bank Ltd.,2,Dev Banks,Development Bank Index
+SADBLP,Shangrila Development Bank Ltd. Promoter Share,14,Promotor Share,
+SAEF,Sanima Equity Fund,13,Mutual Fund,Mutual Fund
+SAEF2,Sanima Equity Fund-2,13,Mutual Fund,Mutual Fund
+SAFLPO,Sagarmatha Finance Limited Promoter,14,N/A,
+SAGAR,Sagar Distillery Limited,8,Manufacturing,Manufacturing And Processing
+SAGF,Sanima Growth Fund,13,Mutual Fund,Mutual Fund
+SAHAS,Sahas Urja Limited,5,Hydropower,HydroPower Index
+SAIL,Shreenagar Agritech Industries Limited,8,Manufacturing,Manufacturing And Processing
+SAJHAP,Sajha Bikas Bank Ltd. Promoter,14,N/A,
+SALICO,Sagarmatha Lumbini Insurance Co. Limited,10,Non-Life Insurance,Non Life Insurance
+SALICOPO,Sagarmatha Lumbini Insurance Co. Limited Promoter Share,14,Promotor Share,
+SAMAJ,Samaj Laghubittya Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+SAMAJP,Samaj Laghubitta Bittiya Sanstha Ltd Promoter,14,N/A,
+SAND2085,10% Sanima Bank Limited Debenture,15,Corporate Debenture,
+SANIMA,Sanima Bank Limited,1,Banking,Banking SubIndex
+SANIMAPNP,8.25% Sanima Perpetual Non-Cumulative Preference Share,16,N/A,
+SANVI,Sanvi Energy Limited,5,Hydropower,HydroPower Index
+SAPDBL,Saptakoshi Development Bank Ltd,2,Dev Banks,Development Bank Index
+SAPDBLP,Saptakoshi Development Bank Ltd Promoter Share,14,Promotor Share,
+SAPIL,Sarvottam Paints Industries Limited,8,Manufacturing,Manufacturing And Processing
+SARBTM,Sarbottam Cement Limited,8,Manufacturing,Manufacturing And Processing
+SBCF,Sunrise Bluechip Fund,13,Mutual Fund,Mutual Fund
+SBD87,8.5% Sanima Debenture 2087,15,Corporate Debenture,
+SBD89,10.25% Sanima Debenture 2089,15,Corporate Debenture,
+SBI,Nepal SBI Bank Limited,1,Banking,Banking SubIndex
+SBIB2079,Nepal SBI Bank - 2079,0,Corporate Debenture,
+SBIBD86,10% Nepal SBI Bank Debenture 2086,15,Corporate Debenture,
+SBID2090,7% Nepal SBI Bank Debenture 2090,0,Corporate Debenture,
+SBID83,10.25% Nepal SBI Bank Debenture 2083,15,Corporate Debenture,
+SBID89,9% Nepal SBI Bank debenture 2089,15,Corporate Debenture,
+SBIPO,Nepal SBI Bank Ltd. Promoter Share,14,Promotor Share,
+SBL,Siddhartha Bank Limited,1,Banking,Banking SubIndex
+SBLB2076,Siddhartha Bank Ltd. Bond -2076,0,Corporate Debenture,
+SBLD2082,10.5% SBL Debenture 2082,15,N/A,
+SBLD2091,S.B.L Debenture 2091,15,Corporate Debenture,
+SBLD83,10.25% SBL Debenture 2083,15,N/A,
+SBLD84,8.5% SBL Debenture 2084,15,Corporate Debenture,
+SBLD89,10.75% SBL Debenture 2089,15,Corporate Debenture,
+SBLPNP,SBL 8.25% Perpetual Non-Cumulative Preference Share,16,N/A,
+SBLPO,Siddhartha Bank Limited Promoter Share,14,Promotor Share,
+SCB,Standard Chartered Bank Limited,1,Banking,Banking SubIndex
+SCBD,10.30% Standard Chartered Bank Nepal Limited Rinpatra,15,Corporate Debenture,
+SCBPO,Standard Chartered Bank Limited Promoter Share,14,Promotor Share,
+SDBD87,9% Shangri-la Development Bank Debenture 2087,15,Corporate Debenture,
+SDBLPO,Siddhartha Development Bank Ltd. Promoter,14,N/A,
+SDLBSL,Sadhana Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+SDLBSLP,Sadhana Laghubitta Bittyia Sanstha Limited Promoter,14,N/A,
+SEF,Siddhartha Equity Fund,13,Mutual Fund,Mutual Fund
+SEF2,Siddhartha Equity Fund 2,13,Mutual Fund,Mutual Fund
+SENSFLTIND,Sensitive Float,0,N/A,
+SENSIND,Sensitive,0,N/A,
+SEOS,Siddhartha Equity Oriented Scheme,13,Mutual Fund,Mutual Fund
+SETIPO,Seti Finance Limited Promoter,14,N/A,
+SEWAPO,Sewa Bikas Bank Limited Promoter,14,N/A,
+SFCL,Samriddhi Finance Company Limited,3,Finance,Finance Index
+SFCLP,Samriddhi Finance Company Limited Promoter Share,14,Promotor Share,
+SFEF,Sunrise Focused Equity Fund,13,Mutual Fund,Mutual Fund
+SFF,Sanima Flexi Fund,13,Mutual Fund,Mutual Fund
+SFLPO,Siddharth Finance Ltd. Promoter,14,N/A,
+SFMF,Sunrise First Mutual Fund,13,Mutual Fund,Mutual Fund
+SGHC,Swet-Ganga Hydropower & Construction Limited,5,Hydropower,HydroPower Index
+SGHL,Sanigad Hydro Limited,5,Hydropower,HydroPower Index
+SGI,Sanima General Insurance Limited,10,Non-Life Insurance,Non Life Insurance
+SGIC,Sanima GIC Insurance Limited,10,Non-Life Insurance,Non Life Insurance
+SGICP,Sanima GIC Insurance Limited Promoter Share,14,Promotor Share,
+SHBL,Sahara Bikas Bank Ltd,2,Dev Banks,Development Bank Index
+SHEL,Singati Hydro Energy Limited,5,Hydropower,HydroPower Index
+SHINE,Shine Resunga Development Bank Ltd.,2,Dev Banks,Development Bank Index
+SHINED,Shine Resunga Debenture,0,Corporate Debenture,
+SHINEP,Shine Resunga Development Bank Limited Promoter Share,14,Promotor Share,
+SHIVM,SHIVAM CEMENTS LTD,8,Manufacturing,Manufacturing And Processing
+SHL,Soaltee Hotel Limited,4,Hotels & Tourism,Hotels And Tourism
+SHLB,Shrijanshil Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+SHLBP,Shrijanshil Laghubitta Baittiya sanstha Limited Promoter,14,N/A,
+SHPC,Sanima Mai Hydropower Ltd.,5,Hydropower,HydroPower Index
+SIC,Sagarmatha Insurance Co. Ltd.,10,Non-Life Insurance,Non Life Insurance
+SICL,Shikhar Insurance Co. Ltd.,10,Non-Life Insurance,Non Life Insurance
+SICLPO,Shikhar Insurance Company Limited Promoter Share,14,Promotor Share,
+SIFC,Shree Investment Finance Co. Ltd.,3,Finance,Finance Index
+SIFCPO,Shree Investment & Finance Company Limited Promoter Share,14,Promotor Share,
+SIGS1,Siddhartha Investment Growth Scheme-1,13,Mutual Fund,Mutual Fund
+SIGS2,Siddhartha Investment Growth Scheme - 2,13,Mutual Fund,Mutual Fund
+SIGS3,Siddhartha Investment Growth Scheme 3,13,Mutual Fund,Mutual Fund
+SIKLES,Sikles Hydropower Limited,5,Hydropower,HydroPower Index
+SIL,Siddhartha Insurance Ltd.,10,Non-Life Insurance,Non Life Insurance
+SINDU,Sindhu Bikash Bank Ltd,2,Dev Banks,Development Bank Index
+SINDUP,Sindhu Bikash Bank Limited Promoter Share,0,Promotor Share,
+SIPD,Shikhar Power Development Limited,5,Hydropower,HydroPower Index
+SJCL,SANJEN JALAVIDHYUT COMPANY LIMITED,5,Hydropower,HydroPower Index
+SJLIC,SuryaJyoti Life Insurance Company Limited,7,Life Insurance,Life Insurance
+SJLICP,Suryajyoti Life Insurance Co. Ltd. Promotor Share,14,Promotor Share,
+SKBBL,Sana Kisan Bikas Laghubitta Bittiya sanstha Limited.,9,Microfinance,Microfinance Index
+SKBBLP,Sana Kisan Bikas Laghubitta Bittiya sanstha Limited Promoter Share,14,Promotor Share,
+SKHEL,Suryakunda Hydro Electric Limited,5,Hydropower,HydroPower Index
+SKHL,Super Khudi Hydropower Limited,5,Hydropower,HydroPower Index
+SLBBL,Swarojgar Laghubitta Bittiya Sanstha Ltd.,9,Microfinance,Microfinance Index
+SLBBLP,Swarojgar Laghu Bitta Bikas Bank Ltd. Promoter Share,14,Promotor Share,
+SLBS,Suryodaya Laghubitta Bittiya Sanstha Ltd.,9,Microfinance,Microfinance Index
+SLBSL,Samudayik Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+SLBSLPO,Samudayik Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+SLCF,Sanima Large Cap Fund,13,Mutual Fund,Mutual Fund
+SLI,Sanima Life Insurance Limited,7,Life Insurance,Life Insurance
+SLICL,Surya Life Insurance Company Limited,7,Life Insurance,Life Insurance
+SLICLP,Surya Life Insurance Co. Ltd. Promoter Share,0,Promotor Share,
+SLK,Shubha Laxmi Kosh,13,Mutual Fund,Mutual Fund
+SMATA,Samata Gharelu Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+SMATAP,Samata Gharelu Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+SMB,Support Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+SMBPO,Support Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+SMFBS,Swabhimaan Laghubitta Bittiya Sanstha Ltd,9,Microfinance,Microfinance Index
+SMFBSP,Swabhimaan Laghubitta Bittiya sanstha Limited,14,Promotor Share,
+SMFDB,Summit Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+SMFDBP,Summit Laghubitta Bittiya Sanstha Ltd. Promoter Share,0,Promotor Share,
+SMH,Super Mai Hydropower Limited,5,Hydropower,HydroPower Index
+SMHL,Super Madi Hydropower Limited,5,Hydropower,HydroPower Index
+SMJC,Sagarmatha Jalabidhyut Company Limited,5,Hydropower,HydroPower Index
+SMPDA,Sampada Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+SMPDAP,Sampada Laghubitta Bittiya Sanstha Limited Promoter Share,0,Promotor Share,
+SNLI,Sun Nepal Life Insurance Company Limited,7,Life Insurance,Life Insurance
+SNLIP,Sun Nepal Life Insurance Company Limited promoter,0,Promotor Share,
+SNMAPO,Sanima Bank Limited Promoter Share,14,Promotor Share,
+SNORL,Snow Rivers Limited,5,Hydropower,HydroPower Index
+SODLBP,Society Development Bank Ltd. Promoter,14,N/A,
+SOHL,Solu Hydropower Limited,5,Hydropower,HydroPower Index
+SONA,Sonapur Minerals and Oil Limited,8,Manufacturing,Manufacturing And Processing
+SOPL,Sopan Pharmaceuticals Limited,8,Manufacturing,Manufacturing And Processing
+SPC,Samling Power Company Limited,5,Hydropower,HydroPower Index
+SPDL,Synergy Power Development Ltd.,5,Hydropower,HydroPower Index
+SPHL,Sayapatri Hydropower Limited,5,Hydropower,HydroPower Index
+SPIL,Siddhartha Premier Insurance Limited,10,Non-Life Insurance,Non Life Insurance
+SPILPO,Siddhartha Premier Insurance Limited Promoter Share,14,Promotor Share,
+SPL,Shuvam Power Company Limited,5,Hydropower,HydroPower Index
+SRBL,Sunrise Bank Limited,1,Banking,Banking SubIndex
+SRBLD83,10.25% Sunrise Bank Debenture 2083,15,Corporate Debenture,
+SRBLPO,Sunrise Bank Ltd Promoter Share,0,Promotor Share,
+SRD80,10% Sunrise Debenture 2080,15,Corporate Debenture,
+SRLI,Sanima Reliance Life Insurance Limited,7,Life Insurance,Life Insurance
+SRLIP,Sanima Reliance Life Insurance Limited Promoter Share,14,Promotor Share,
+SSHL,Shiva Shree Hydropower Limited,5,Hydropower,HydroPower Index
+SSIS,Siddhartha Systematic Investment Scheme,13,Mutual Fund,Mutual Fund
+STC,Salt Trading Corporation,12,Tradings,Trading Index
+SUBBLP,Subhechha Bikas Bank Limited Promoter,14,N/A,
+SUPRMP,Supreme Development Bank Ltd. Promoter,14,N/A,
+SWASTIK,Swastik Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+SWASTIKP,Swastik Laghubitta Bittiya Sanstha Limited Promoter Share,0,Promotor Share,
+SWBBL,Swabalamban Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+SWBBLP,Swabalamban Laghubitta Bittiya Sanstha Limited Promoter Share,0,Promotor Share,
+SWBBLPO,Swabalamban Laghubitta Bittiya Sanstha Limited Promoter,14,N/A,
+SWMF,Suryodaya Womi Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+SWMFPO,Suryodaya Womi Laghubitta Bittiya Sanstha Limited Promoter,14,Promotor Share,
+SYPNL,SY Panel Nepal Limited,8,Manufacturing,Manufacturing And Processing
+TAMOR,Sanima Middle Tamor Hydropower Limited,5,Hydropower,HydroPower Index
+TBBLP,Triveni Bikas Bank Limited Promoter Share,14,Promotor Share,
+TDBLPO,Tourism Development Bank Limited Promoter,14,N/A,
+TPC,Terhathum Power Company Limited,5,Hydropower,HydroPower Index
+TPKHL,Taksar Pikhuwa Khola Hydropower Limited,5,Hydropower,HydroPower Index
+TRADINGIND,Trading,0,N/A,
+TRDIND,Tradings,0,N/A,
+TRH,Taragaon Regency Hotel Limited,4,Hotels & Tourism,Hotels And Tourism
+TSHL,Three Star Hydropower Limited,5,Hydropower,HydroPower Index
+TTL,Trade Tower Limited,11,Others,Others Index
+TVCL,Trishuli Jal Vidhyut Company Limited,5,Hydropower,HydroPower Index
+UAIL,United Ajod Insurance Limited,10,Non-Life Insurance,Non Life Insurance
+UAILPO,United Ajod Insurance Limited Promoter Share,14,Promotor Share,
+UFCLPO,Union Finance Co. Ltd.Promoter,14,N/A,
+UFILPO,Unique Finance Ltd. Promoter,14,N/A,
+UFLPO,United Finance Company Limited Promoter Share,0,Promotor Share,
+UHEWA,Upper Hewakhola Hydropower Company Limited,5,Hydropower,HydroPower Index
+UIC,United Insurance Co. (Nepal) Ltd.,10,Non-Life Insurance,Non Life Insurance
+ULBSL,Upakar Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+ULBSLPO,Upakar Laghubitta Bittiya Sanstha Limited Promoter,14,Promotor Share,
+ULHC,Upper Lohore Khola Hydropower Company Limited,5,Hydropower,HydroPower Index
+ULI,Union Life Insurance Company Limited,7,Life Insurance,Life Insurance
+UMHL,United Modi Hydropower Ltd.,5,Hydropower,HydroPower Index
+UMRH,United IDI Mardi RB Hydropower Limited.,5,Hydropower,HydroPower Index
+UNHPL,Union Hydropower Limited,5,Hydropower,HydroPower Index
+UNL,Unilever Nepal Limited,8,Manufacturing,Manufacturing And Processing
+UNLB,Unique Nepal Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+UNLBP,Unique Nepal Laghubitta Bittiya Sanstha Limited Promoter,14,Promotor Share,
+UPCL,UNIVERSAL POWER COMPANY LTD,5,Hydropower,HydroPower Index
+UPPER,Upper Tamakoshi Hydropower Ltd,5,Hydropower,HydroPower Index
+USHEC,Upper Solu Hydro Electric Company Limited,5,Hydropower,HydroPower Index
+USHL,Upper Syange Hydropower Limited,5,Hydropower,HydroPower Index
+USLB,Unnati Sahakarya Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+USLBP,Unnati Sahakarya Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+VLBS,Vijaya laghubitta Bittiya Sanstha Ltd.,9,Microfinance,Microfinance Index
+VLBSPO,Vijaya laghubitta Bittiya Sanstha Ltd. Promoter Share,14,Promotor Share,
+VLUCL,Vision Lumbini Urja Company Limited,5,Hydropower,HydroPower Index
+WNLB,WEAN Nepal Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
+WNLBP,Wean Nepal Laghubitta Bittiya Sanstha Limited Promoter Share,14,Promotor Share,
+YMHL,Yambaling Hydropower Limited,5,Hydropower,HydroPower Index
