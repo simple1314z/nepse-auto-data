@@ -147,12 +147,9 @@ GASY,Garima Subarna Yojana,0,Mutual Fund,Mutual Fund
 GBBD85,"Garima Debenture, 2085",15,Corporate Debenture,
 GBBL,Garima Bikas Bank Limited,2,Dev Banks,Development Bank Index
 GBBLPO,Garima Bikas Bank Limited Promoter Share,14,Promotor Share,
-GBD80,10.25% Global IME Bank Limited Debenture 2080/81,0,Corporate Debenture,
-GBD8081,0.25% Global IME Bank Limited Debenture 2080/81,15,N/A,
-GBILD84,Global IME Bank Debenture 2084/85,0,Corporate Debenture,
-GBILD8485,11.25% Global IME Bank Debenture 2084/85,15,N/A,
-GBILD86,8.5% Global IME Bank Limited Debenture 2086/87,0,Corporate Debenture,
-GBILD8687,Global IME Bank Limited Debenture 2086/87,15,N/A,
+GBD80/81,10.25% Global IME Bank Limited Debenture 2080/81,15,Corporate Debenture,
+GBILD84/85,Global IME Bank Debenture 2084/85,15,Corporate Debenture,
+GBILD86/87,8.5% Global IME Bank Limited Debenture 2086/87,15,Corporate Debenture,
 GBIME,Global IME Bank Limited,1,Banking,Banking SubIndex
 GBIMEB2076,Global IME Bank -2076,0,Corporate Debenture,
 GBIMEP,Global IME Bank Limited Promoter Share,14,Promotor Share,
@@ -372,8 +369,7 @@ MMFDBP,Mirmire Laghubitta Bittiya Sanstha Ltd. Promoter Share,14,Promotor Share,
 MMKJL,Mathillo Mailun Khola Jalvidhyut Limited,5,Hydropower,HydroPower Index
 MNBBL,Muktinath Bikas Bank Ltd.,2,Dev Banks,Development Bank Index
 MNBBLP,Muktinath Bikas Bank Limited Promoter Share,14,Promotor Share,
-MND84,8.75% Muktinath Debenture/Rinpatra 2084/85,0,Corporate Debenture,
-MND8485,Muktinath Debenture 2084/85,15,N/A,
+MND84/85,8.75% Muktinath Debenture/Rinpatra 2084/85,15,Corporate Debenture,
 MNMF1,Muktinath Mutual Fund 1,13,Mutual Fund,Mutual Fund
 MNMF2,MUKTINATH MUTUAL FUND 2,13,Mutual Fund,Mutual Fund
 MPFL,Multipurpose Finance Company Limited,3,Finance,Finance Index
@@ -439,10 +435,10 @@ NICA,NIC Asia Bank Ltd.,1,Banking,Banking SubIndex
 NICAD2091,7% NIC Asia Debenture 2091,0,Corporate Debenture,
 NICAD8182,9% NIC Asia Debenture 2081/82,15,N/A,
 NICAD8283,11% NIC Asia Debenture 2082/83,15,N/A,
-NICAD85,NIC Asia Debenture 2085/86,0,Corporate Debenture,
+NICAD85/86,NIC Asia Debenture 2085/86,0,Corporate Debenture,
 NICAP,NIC Asia Bank Limted Promoter Share,14,Promotor Share,
 NICBF,NIC Asia Balanced Fund,13,Mutual Fund,Mutual Fund
-NICD8384,10.25% NIC Asia Debenture 2083/84,15,N/A,
+NICD83/84,10.25% NIC Asia Debenture 2083/84,15,N/A,
 NICD88,8.5% NIC Asia Rinpatra 2088,15,Corporate Debenture,
 NICEF,NIC ASIA Equity Opportunity Fund,13,Mutual Fund,Mutual Fund
 NICELIS,NIC Asia Equity Linked Investment Scheme,0,Mutual Fund,Mutual Fund
@@ -457,8 +453,7 @@ NICSF,NIC Asia Select - 30 (Index Fund),13,Mutual Fund,Mutual Fund
 NIFRA,Nepal Infrastructure Bank Limited,6,Investment,Investment
 NIFRAGED,Nifra Green Energy Debenture 6% - 2088/89,0,Corporate Debenture,
 NIFRAP,Nepal Infrastructure Bank Limited Promoter,0,Promotor Share,
-NIFRAUR85,Nifra Urja 7% -2085/86,0,Corporate Debenture,
-NIFRAUR8586,NIFRA Uraj Rinpatra7%-2085/86,15,N/A,
+NIFRAUR85/86,Nifra Urja 7% -2085/86,15,Corporate Debenture,
 NIL,Neco Insurance Co. Ltd.,10,Non-Life Insurance,Non Life Insurance
 NILPO,Neco Insurace Co. Ltd. Promoter,14,Promotor Share,
 NIMB,Nepal Investment Mega Bank Limited,1,Banking,Banking SubIndex
@@ -476,11 +471,9 @@ NLO,Nepal Lube Oil Limited,8,Manufacturing,Manufacturing And Processing
 NMB,NMB Bank Limited,1,Banking,Banking SubIndex
 NMB50,NMB 50,13,Mutual Fund,Mutual Fund
 NMBD2085,10% NMB DEBENTURE 2085,15,Corporate Debenture,
-NMBD87,8.50% NMB Rinpatra 2087/88,0,Corporate Debenture,
-NMBD8788,NMB Debenture 8.50% - 2087/88,15,N/A,
-NMBD89,NMB Debenture 10.75%-2089/2090,0,Corporate Debenture,
-NMBD8990,NMB Debenture 10.75%-2089/90,15,N/A,
-NMBEB9293,NMB Energy Bond 4% - 2092/93,15,N/A,
+NMBD87/88,8.50% NMB Rinpatra 2087/88,15,Corporate Debenture,
+NMBD89/90,NMB Debenture 10.75%-2089/2090,15,Corporate Debenture,
+NMBEB92/93,NMB Energy Bond 4% - 2092/93,15,N/A,
 NMBHF1,NMB Hybrid Fund L-1,13,Mutual Fund,Mutual Fund
 NMBHF2,NMB Hybrid Fund L-II,13,Mutual Fund,Mutual Fund
 NMBMF,NMB Laghubitta Bittiya Sanstha Ltd.,9,Microfinance,Microfinance Index
@@ -491,8 +484,7 @@ NMBSBF,NMB Saral Bachat Fund - E,13,Mutual Fund,Mutual Fund
 NMBSBFE,NMB Saral Bachat Fund-E,0,Mutual Fund,Mutual Fund
 NMBSEL,NMB Securities Limited,0,Tradings,Trading Index
 NMBSF1,NMB Sulav Investment Fund-1,13,Mutual Fund,Mutual Fund
-NMBUR93,4% NMB Urja Rinpatra (Energy Bond II) 4%-2093/94,0,Corporate Debenture,
-NMBUR9394,NMB Energy Bond 4% - 2093/94,15,N/A,
+NMBUR93/94,4% NMB Urja Rinpatra (Energy Bond II) 4%-2093/94,15,Corporate Debenture,
 NMFBS,National Laghubitta Bittiya Sanstha Limited,9,Microfinance,Microfinance Index
 NMFBSP,National Laghubitta Bittiya Sanstha Ltd. Promoter,14,Promotor Share,
 NMIC,Nepal Micro Insurance Co. Ltd.,10,Non-Life Insurance,Non Life Insurance

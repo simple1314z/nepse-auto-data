@@ -18,13 +18,14 @@ from __future__ import annotations
 
 import argparse
 import csv
+import io
 import json
 import logging
 import re
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -67,23 +68,42 @@ NEGATIVE_NEWS_RE = re.compile(
 )
 
 
-def write_csv(path: Path, fieldnames: list[str], rows: list[dict[str, Any]]) -> None:
-    """Write rows to CSV atomically via parent dir creation."""
+def write_csv(path: Path, fieldnames: list[str], rows: list[dict[str, Any]]) -> bool:
+    """Write rows to CSV atomically with LF line endings, only when content changed."""
+    buf = io.StringIO()
+    writer = csv.DictWriter(buf, fieldnames=fieldnames, extrasaction="ignore", lineterminator="\n")
+    writer.writeheader()
+    writer.writerows(rows)
+    new_text = buf.getvalue()
+    if path.exists():
+        try:
+            if path.read_text(encoding="utf-8") == new_text:
+                return False
+        except Exception:
+            pass
     path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=fieldnames, extrasaction="ignore")
-        writer.writeheader()
-        writer.writerows(rows)
+    with path.open("w", newline="\n", encoding="utf-8") as f:
+        f.write(new_text)
+    return True
 
 
-def write_json(path: Path, payload: Any, pretty: bool = True) -> None:
-    """Write JSON payload to file."""
+def write_json(path: Path, payload: Any, pretty: bool = True) -> bool:
+    """Write JSON payload to file cleanly with LF newlines when content changed."""
+    new_text = (
+        json.dumps(payload, indent=2, ensure_ascii=False)
+        if pretty
+        else json.dumps(payload, separators=(",", ":"), ensure_ascii=False)
+    )
+    if path.exists():
+        try:
+            if path.read_text(encoding="utf-8") == new_text:
+                return False
+        except Exception:
+            pass
     path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("w", encoding="utf-8") as f:
-        if pretty:
-            json.dump(payload, f, indent=2, ensure_ascii=False)
-        else:
-            json.dump(payload, f, separators=(",", ":"), ensure_ascii=False)
+    with path.open("w", encoding="utf-8", newline="\n") as f:
+        f.write(new_text)
+    return True
 
 
 def write_json_if_changed(path: Path, payload: dict[str, Any], data_key: str, pretty: bool = True) -> bool:
@@ -124,7 +144,7 @@ def parse_merolagani_company_list(html: str) -> list[dict[str, Any]]:
     seen: set[str] = set()
     blocks = re.split(r'<h3[^>]*class="[^"]*panel-title[^"]*"[^>]*>', html, flags=re.I)[1:]
     row_re = re.compile(
-        r'CompanyDetail\.aspx\?symbol=([A-Za-z0-9._-]+)[^>]*>([^<]+)</a>[\s\S]*?<td[^>]*>([\s\S]*?)</td>',
+        r'CompanyDetail\.aspx\?symbol=([A-Za-z0-9._/-]+)[^>]*>([^<]+)</a>[\s\S]*?<td[^>]*>([\s\S]*?)</td>',
         re.I,
     )
     for block in blocks:
@@ -530,14 +550,14 @@ def update_indices(trade_date: str) -> None:
 # ── 4. Full-Market Floorsheet (Chukul Primary + MeroLagani Fallback) ──────────
 
 
-def fetch_chukul_floorsheet_day(symbols: list[str], target_date: str, max_workers: int = 12) -> list[dict[str, Any]]:
+def fetch_chukul_floorsheet_day(symbols: list[str], target_date: str, max_workers: int = 16) -> list[dict[str, Any]]:
     """Fetch full-market floorsheet for target_date from Chukul per-symbol endpoint."""
     by_tx: dict[str, dict[str, Any]] = {}
 
     def worker(sym: str) -> list[dict[str, Any]]:
-        url = f"https://chukul.com/api/data/floorsheet/?symbol={urllib.parse.quote(sym)}&date={urllib.parse.quote(target_date)}"
+        url = f"https://chukul.com/api/data/floorsheet/?symbol={urllib.parse.quote(sym, safe='')}&date={urllib.parse.quote(target_date)}"
         try:
-            rows = http_get_json(url, timeout=15, retries=3)
+            rows = http_get_json(url, timeout=15, retries=2)
             return rows if isinstance(rows, list) else []
         except Exception:
             return []
@@ -642,11 +662,14 @@ def fetch_merolagani_floorsheet_day(target_date: str) -> list[dict[str, Any]]:
                 "date": target_date,
             }
 
-        next_m = re.search(
-            r'title="Next Page"[^>]*onclick="[^"]*changePageIndex\(\'([^\']+)\',\s*\'([^\']+)\',\s*\'([^\']+)\'"',
-            page_html,
-            re.I,
-        )
+        next_m = None
+        next_tag_m = re.search(r"<a\b[^>]*title=[\"']Next Page[\"'][^>]*>", page_html, re.I)
+        if next_tag_m:
+            next_m = re.search(
+                r"changePageIndex\([\"']([^\"']+)[\"'],\s*[\"']([^\"']+)[\"'],\s*[\"']([^\"']+)[\"']\)",
+                next_tag_m.group(0),
+                re.I,
+            )
         if not next_m:
             break
         next_page, hidden_id, submit_id = next_m.group(1), next_m.group(2), next_m.group(3)
@@ -665,15 +688,65 @@ def fetch_merolagani_floorsheet_day(target_date: str) -> list[dict[str, Any]]:
     return [by_tx[tx] for tx in sorted(by_tx)]
 
 
-def update_floorsheet(target_date: str, symbols: list[str], force: bool = False) -> Path | None:
+def detect_missing_recent_trading_dates(
+    live_date: str,
+    lookback_days: int = 10,
+) -> list[str]:
+    """Find recent confirmed trading dates (from NEPSE index history + live_date) missing floorsheet CSVs."""
+    today_str = npt_now().strftime("%Y-%m-%d")
+    cutoff_str = (npt_now() - timedelta(days=max(1, lookback_days))).strftime("%Y-%m-%d")
+    trading_dates: set[str] = set()
+
+    nepse_idx_csv = ROOT_DIR / "history" / "indices" / "NEPSE.csv"
+    if nepse_idx_csv.exists():
+        try:
+            with nepse_idx_csv.open("r", encoding="utf-8", errors="ignore", newline="") as f:
+                for r in csv.DictReader(f):
+                    d = str(r.get("date") or "").strip()[:10]
+                    if cutoff_str <= d <= today_str:
+                        trading_dates.add(d)
+        except Exception:
+            pass
+
+    if cutoff_str <= live_date <= today_str:
+        trading_dates.add(live_date)
+
+    missing: list[str] = []
+    for d in sorted(trading_dates):
+        out_path = ROOT_DIR / "floorsheet" / f"floorsheet_{d}.csv"
+        if not out_path.exists() or out_path.stat().st_size <= 200:
+            missing.append(d)
+    return missing
+
+
+def update_floorsheet(
+    target_date: str,
+    symbols: list[str],
+    force: bool = False,
+    priority_symbols: list[str] | None = None,
+    expected_tx_count: int = 0,
+) -> Path | None:
     """Download floorsheet_YYYY-MM-DD.csv if not already present (or if force=True)."""
     out_path = ROOT_DIR / "floorsheet" / f"floorsheet_{target_date}.csv"
     if out_path.exists() and not force and out_path.stat().st_size > 200:
         log.info("Floorsheet %s already exists (%s), skipping download.", target_date, out_path.name)
         return out_path
 
-    log.info("Downloading floorsheet for %s across %d symbols via Chukul...", target_date, len(symbols))
-    rows = fetch_chukul_floorsheet_day(symbols, target_date)
+    primary_syms = priority_symbols if priority_symbols and len(priority_symbols) >= 50 else symbols
+    log.info("Downloading floorsheet for %s across %d symbols via Chukul...", target_date, len(primary_syms))
+    rows = fetch_chukul_floorsheet_day(primary_syms, target_date)
+
+    if primary_syms is not symbols and (len(rows) < 50 or (expected_tx_count > 100 and len(rows) < int(expected_tx_count * 0.9))):
+        remaining_syms = [s for s in symbols if s not in set(primary_syms)]
+        if remaining_syms:
+            log.info("Checking %d extra symbols for %s (got %d rows vs expected ~%d)...", len(remaining_syms), target_date, len(rows), expected_tx_count)
+            extra = fetch_chukul_floorsheet_day(remaining_syms, target_date)
+            if extra:
+                merged = {r["transaction"]: r for r in rows}
+                for r in extra:
+                    merged[r["transaction"]] = r
+                rows = [merged[tx] for tx in sorted(merged)]
+
     if len(rows) < 50:
         log.warning("Chukul returned %d rows for %s; trying MeroLagani fallback...", len(rows), target_date)
         ml_rows = fetch_merolagani_floorsheet_day(target_date)
@@ -951,10 +1024,18 @@ def main() -> None:
         log.error("Failed to retrieve GetStockLive snapshot.")
         sys.exit(1)
 
-    target_date = args.date.strip() or live_date
+    target_date = args.date.strip()
     symbols_meta = update_symbols_and_brokers(np_stocks)
 
     live_symbols = sorted({sanitize_symbol(r.get("stockSymbol", "")) for r in np_stocks if r.get("stockSymbol")})
+    traded_live_symbols = sorted(
+        {
+            sanitize_symbol(r.get("stockSymbol", ""))
+            for r in np_stocks
+            if r.get("stockSymbol") and (parse_number(r.get("volume")) > 0 or parse_number(r.get("noOfTransactions")) > 0)
+        }
+    )
+    expected_tx_total = sum(int(parse_number(r.get("noOfTransactions"))) for r in np_stocks)
     all_symbols = sorted({m["symbol"] for m in symbols_meta} | set(live_symbols))
 
     save_daily_stock_ohlc_and_snapshot(live_date, np_stocks)
@@ -963,7 +1044,22 @@ def main() -> None:
     if args.backfill_stock_history:
         backfill_stock_histories(live_symbols)
 
-    update_floorsheet(target_date, all_symbols, force=args.force_floorsheet)
+    if target_date:
+        dates_to_sync = [target_date]
+    else:
+        dates_to_sync = detect_missing_recent_trading_dates(live_date, lookback_days=10)
+        if live_date not in dates_to_sync:
+            dates_to_sync.append(live_date)
+
+    for fs_date in dates_to_sync:
+        is_live_day = fs_date == live_date
+        update_floorsheet(
+            fs_date,
+            all_symbols,
+            force=args.force_floorsheet and is_live_day,
+            priority_symbols=(traded_live_symbols or live_symbols),
+            expected_tx_count=expected_tx_total if is_live_day else 0,
+        )
 
     if not args.skip_fundamentals:
         update_fundamentals(live_symbols)

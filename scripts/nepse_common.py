@@ -234,8 +234,8 @@ def resolve_sector_meta(raw_name: str) -> tuple[str, str]:
 
 
 def sanitize_symbol(sym: str) -> str:
-    """Normalize NEPSE stock symbol."""
-    return re.sub(r"[^A-Z0-9._-]", "", (sym or "").strip().upper())
+    """Normalize NEPSE stock symbol while preserving debenture slashes (e.g. GBILD84/85)."""
+    return re.sub(r"[^A-Z0-9._/-]", "", (sym or "").strip().upper())
 
 
 def normalize_broker_id(val: Any) -> str:

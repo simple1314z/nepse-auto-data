@@ -380,7 +380,7 @@ def build_backup(
         except Exception:
             pass
 
-    with out_path.open("w", encoding="utf-8") as f:
+    with out_path.open("w", encoding="utf-8", newline="\n") as f:
         json.dump(payload, f, separators=(",", ":"))
     return payload
 

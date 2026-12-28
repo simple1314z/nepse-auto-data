@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:17:04.519283Z",
+  "updatedAt": "2026-12-28T11:39:17.599624Z",
   "items": [
     {
       "symbol": "10NICD208586",
@@ -1038,45 +1038,24 @@
       "sectorIndexSymbol": ""
     },
     {
-      "symbol": "GBD80",
+      "symbol": "GBD80/81",
       "name": "10.25% Global IME Bank Limited Debenture 2080/81",
-      "sectorId": 0,
+      "sectorId": 15,
       "sectorName": "Corporate Debenture",
       "sectorIndexSymbol": ""
     },
     {
-      "symbol": "GBD8081",
-      "name": "0.25% Global IME Bank Limited Debenture 2080/81",
-      "sectorId": 15,
-      "sectorName": "N/A",
-      "sectorIndexSymbol": ""
-    },
-    {
-      "symbol": "GBILD84",
+      "symbol": "GBILD84/85",
       "name": "Global IME Bank Debenture 2084/85",
-      "sectorId": 0,
+      "sectorId": 15,
       "sectorName": "Corporate Debenture",
       "sectorIndexSymbol": ""
     },
     {
-      "symbol": "GBILD8485",
-      "name": "11.25% Global IME Bank Debenture 2084/85",
-      "sectorId": 15,
-      "sectorName": "N/A",
-      "sectorIndexSymbol": ""
-    },
-    {
-      "symbol": "GBILD86",
+      "symbol": "GBILD86/87",
       "name": "8.5% Global IME Bank Limited Debenture 2086/87",
-      "sectorId": 0,
-      "sectorName": "Corporate Debenture",
-      "sectorIndexSymbol": ""
-    },
-    {
-      "symbol": "GBILD8687",
-      "name": "Global IME Bank Limited Debenture 2086/87",
       "sectorId": 15,
-      "sectorName": "N/A",
+      "sectorName": "Corporate Debenture",
       "sectorIndexSymbol": ""
     },
     {
@@ -2613,17 +2592,10 @@
       "sectorIndexSymbol": ""
     },
     {
-      "symbol": "MND84",
+      "symbol": "MND84/85",
       "name": "8.75% Muktinath Debenture/Rinpatra 2084/85",
-      "sectorId": 0,
-      "sectorName": "Corporate Debenture",
-      "sectorIndexSymbol": ""
-    },
-    {
-      "symbol": "MND8485",
-      "name": "Muktinath Debenture 2084/85",
       "sectorId": 15,
-      "sectorName": "N/A",
+      "sectorName": "Corporate Debenture",
       "sectorIndexSymbol": ""
     },
     {
@@ -3082,7 +3054,7 @@
       "sectorIndexSymbol": ""
     },
     {
-      "symbol": "NICAD85",
+      "symbol": "NICAD85/86",
       "name": "NIC Asia Debenture 2085/86",
       "sectorId": 0,
       "sectorName": "Corporate Debenture",
@@ -3103,7 +3075,7 @@
       "sectorIndexSymbol": "Mutual Fund"
     },
     {
-      "symbol": "NICD8384",
+      "symbol": "NICD83/84",
       "name": "10.25% NIC Asia Debenture 2083/84",
       "sectorId": 15,
       "sectorName": "N/A",
@@ -3208,17 +3180,10 @@
       "sectorIndexSymbol": ""
     },
     {
-      "symbol": "NIFRAUR85",
+      "symbol": "NIFRAUR85/86",
       "name": "Nifra Urja 7% -2085/86",
-      "sectorId": 0,
-      "sectorName": "Corporate Debenture",
-      "sectorIndexSymbol": ""
-    },
-    {
-      "symbol": "NIFRAUR8586",
-      "name": "NIFRA Uraj Rinpatra7%-2085/86",
       "sectorId": 15,
-      "sectorName": "N/A",
+      "sectorName": "Corporate Debenture",
       "sectorIndexSymbol": ""
     },
     {
@@ -3341,35 +3306,21 @@
       "sectorIndexSymbol": ""
     },
     {
-      "symbol": "NMBD87",
+      "symbol": "NMBD87/88",
       "name": "8.50% NMB Rinpatra 2087/88",
-      "sectorId": 0,
+      "sectorId": 15,
       "sectorName": "Corporate Debenture",
       "sectorIndexSymbol": ""
     },
     {
-      "symbol": "NMBD8788",
-      "name": "NMB Debenture 8.50% - 2087/88",
-      "sectorId": 15,
-      "sectorName": "N/A",
-      "sectorIndexSymbol": ""
-    },
-    {
-      "symbol": "NMBD89",
+      "symbol": "NMBD89/90",
       "name": "NMB Debenture 10.75%-2089/2090",
-      "sectorId": 0,
+      "sectorId": 15,
       "sectorName": "Corporate Debenture",
       "sectorIndexSymbol": ""
     },
     {
-      "symbol": "NMBD8990",
-      "name": "NMB Debenture 10.75%-2089/90",
-      "sectorId": 15,
-      "sectorName": "N/A",
-      "sectorIndexSymbol": ""
-    },
-    {
-      "symbol": "NMBEB9293",
+      "symbol": "NMBEB92/93",
       "name": "NMB Energy Bond 4% - 2092/93",
       "sectorId": 15,
       "sectorName": "N/A",
@@ -3446,17 +3397,10 @@
       "sectorIndexSymbol": "Mutual Fund"
     },
     {
-      "symbol": "NMBUR93",
+      "symbol": "NMBUR93/94",
       "name": "4% NMB Urja Rinpatra (Energy Bond II) 4%-2093/94",
-      "sectorId": 0,
-      "sectorName": "Corporate Debenture",
-      "sectorIndexSymbol": ""
-    },
-    {
-      "symbol": "NMBUR9394",
-      "name": "NMB Energy Bond 4% - 2093/94",
       "sectorId": 15,
-      "sectorName": "N/A",
+      "sectorName": "Corporate Debenture",
       "sectorIndexSymbol": ""
     },
     {

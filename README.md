@@ -20,7 +20,7 @@ Automated Nepal Stock Exchange (NEPSE) market data archive and daily GitHub Acti
 ## Automation (GitHub Actions)
 
 The workflow `.github/workflows/daily_nepse_sync.yml` runs automatically on GitHub's cloud servers:
-- **Schedule:** Sunday–Thursday at `3:35 PM NPT` (`09:50 UTC`) and `4:45 PM NPT` (`11:00 UTC`)
+- **Schedule:** Sunday–Thursday staggered after market close (`3:12 PM`, `3:28 PM`, `4:04 PM`, `5:02 PM`, `7:22 PM NPT`) plus a `7:08 AM NPT` Sun–Fri catch-up run (all off-peak UTC minutes, auto-backfilling any missed trading days).
 - **Manual run:** Actions tab → **Auto Download NEPSE Data** → **Run workflow**
 - **Holidays:** Skips automatically without empty commits when market is closed.
 
