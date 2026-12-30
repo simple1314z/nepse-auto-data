@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:39:17.599624Z",
+  "updatedAt": "2026-12-30T08:03:46.744160Z",
   "items": [
     {
       "symbol": "10NICD208586",
@@ -2849,6 +2849,13 @@
       "sectorId": 14,
       "sectorName": "N/A",
       "sectorIndexSymbol": ""
+    },
+    {
+      "symbol": "NCAT",
+      "name": "N.C. Agro Tech Industries Limited",
+      "sectorId": 8,
+      "sectorName": "Manufacturing",
+      "sectorIndexSymbol": "Manufacturing And Processing"
     },
     {
       "symbol": "NCCB",
