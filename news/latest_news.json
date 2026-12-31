@@ -1,11 +1,59 @@
 {
   "source": "sharesansar.com",
-  "updatedAt": "2026-12-30T08:05:30.402813Z",
+  "updatedAt": "2026-12-31T08:05:59.966504Z",
   "count": 20,
   "items": [
     {
-      "title": "Nepal's beauty is rooted in the coexistence of diverse cultures: Vice President Yadav",
+      "title": "Golyan Foundation's Community Dog Protection Campaign Continues For Two Months",
       "url": "https://www.sharesansar.com/newsdetail/watch-live-video-of-nepal-investment-summit-2019-2nd-day",
+      "kind": "announcement",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Reminder! Last Trading Day to Secure Sahas Urja Limited's Right Share",
+      "url": "https://www.sharesansar.com/newsdetail/reminder-last-trading-day-to-secure-sahas-urja-limiteds-right-share-2026-12-31",
+      "kind": "announcement",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "title": "NRB Announces Rs. 25 Billion Bond Issuance with One Year Maturity",
+      "url": "https://www.sharesansar.com/newsdetail/nrb-announces-rs-25-billion-bond-issuance-with-one-year-maturity-2026-12-31",
+      "kind": "announcement",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Nepal Gets Permission to Import 1,004 Megawatt Power from India",
+      "url": "https://www.sharesansar.com/newsdetail/nepal-gets-permission-to-import-1004-megawatt-power-from-india-2026-12-31",
+      "kind": "announcement",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Gold and Silver Price Rises; Check Today's Updated Rate",
+      "url": "https://www.sharesansar.com/newsdetail/gold-and-silver-price-rises-check-todays-updated-rate-2026-12-31",
+      "kind": "announcement",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Indradev Yadav Appointed Chairperson of Rastriya Beema Company Limited",
+      "url": "https://www.sharesansar.com/newsdetail/indradev-yadav-appointed-chairperson-of-rastriya-beema-company-limited-2026-12-31",
+      "kind": "announcement",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Nepal Life Insurance Proposes 10.53% Dividend for FY 2082/83; How Much in Bonus Shares and Cash?",
+      "url": "https://www.sharesansar.com/newsdetail/nepal-life-insurance-proposes-1053-dividend-for-fy-208283-how-much-in-bonus-shares-and-cash-2026-12-31",
+      "kind": "announcement",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "title": "Reminder! Last Trading Day to Secure Dividend of Nine Companies",
+      "url": "https://www.sharesansar.com/newsdetail/reminder-last-trading-day-to-secure-dividend-of-nine-companies-2026-12-31",
+      "kind": "announcement",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "title": "Nepal's beauty is rooted in the coexistence of diverse cultures: Vice President Yadav",
+      "url": "https://www.sharesansar.com/newsdetail/nepals-beauty-is-rooted-in-the-coexistence-of-diverse-cultures-vice-president-yadav-2026-12-30",
       "kind": "announcement",
       "sentiment": "NEUTRAL"
     },
@@ -16,110 +64,62 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "VG Motors Appointed Official Importer of MAX POWER EV Chargers in Nepal",
-      "url": "https://www.sharesansar.com/newsdetail/vg-motors-appointed-official-importer-of-max-power-ev-chargers-in-nepal-2026-12-30",
-      "kind": "announcement",
+      "title": "Golyan Foundation's Community Dog Protection Campaign Continues For Two Months",
+      "url": "https://www.sharesansar.com/newsdetail/watch-live-video-of-nepal-investment-summit-2019-2nd-day",
+      "kind": "news",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Ministry of Finance Invites Applications for CDSC Chief Executive Officer",
-      "url": "https://www.sharesansar.com/newsdetail/ministry-of-finance-invites-applications-for-cdsc-chief-executive-officer-2026-12-30",
-      "kind": "announcement",
+      "title": "Reminder! Last Trading Day to Secure Sahas Urja Limited's Right Share",
+      "url": "https://www.sharesansar.com/newsdetail/reminder-last-trading-day-to-secure-sahas-urja-limiteds-right-share-2026-12-31",
+      "kind": "news",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "title": "NRB Announces Rs. 25 Billion Bond Issuance with One Year Maturity",
+      "url": "https://www.sharesansar.com/newsdetail/nrb-announces-rs-25-billion-bond-issuance-with-one-year-maturity-2026-12-31",
+      "kind": "news",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "RBBL Signs MoU to Disburse Collateral-Free Startup Loans",
-      "url": "https://www.sharesansar.com/newsdetail/rbbl-signs-mou-to-disburse-collateral-free-startup-loans-2026-12-30",
-      "kind": "announcement",
+      "title": "Nepal Gets Permission to Import 1,004 Megawatt Power from India",
+      "url": "https://www.sharesansar.com/newsdetail/nepal-gets-permission-to-import-1004-megawatt-power-from-india-2026-12-31",
+      "kind": "news",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "No Need to Travel Home: Register Birth, Death, Marriage, and Divorce Where You Live",
-      "url": "https://www.sharesansar.com/newsdetail/no-need-to-travel-home-register-birth-death-marriage-and-divorce-where-you-live-2026-12-30",
-      "kind": "announcement",
+      "title": "Gold and Silver Price Rises; Check Today's Updated Rate",
+      "url": "https://www.sharesansar.com/newsdetail/gold-and-silver-price-rises-check-todays-updated-rate-2026-12-31",
+      "kind": "news",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Gold Price Falls by 3800 in Tola; Silver by 90",
-      "url": "https://www.sharesansar.com/newsdetail/gold-price-falls-by-3800-in-tola-silver-by-90-2026-12-30",
-      "kind": "announcement",
+      "title": "Indradev Yadav Appointed Chairperson of Rastriya Beema Company Limited",
+      "url": "https://www.sharesansar.com/newsdetail/indradev-yadav-appointed-chairperson-of-rastriya-beema-company-limited-2026-12-31",
+      "kind": "news",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "NC Agro Tech Industries Limited Issuing IPO Shares to Locals of Nawalparasi District And Nepalese Employed Abroad From Poush 28",
-      "url": "https://www.sharesansar.com/newsdetail/nc-agro-tech-industries-limited-issuing-ipo-shares-to-locals-of-nawalparasi-district-and-nepalese-employed-abroad-from-poush-28-2026-12-30",
-      "kind": "announcement",
-      "sentiment": "NEUTRAL"
+      "title": "Nepal Life Insurance Proposes 10.53% Dividend for FY 2082/83; How Much in Bonus Shares and Cash?",
+      "url": "https://www.sharesansar.com/newsdetail/nepal-life-insurance-proposes-1053-dividend-for-fy-208283-how-much-in-bonus-shares-and-cash-2026-12-31",
+      "kind": "news",
+      "sentiment": "POSITIVE"
     },
     {
-      "title": "NEPSE to Remain Closed Today, Govt Declares Public Holiday on The Occasion of Tamu Lhosar",
-      "url": "https://www.sharesansar.com/newsdetail/nepse-to-remain-closed-today-govt-declares-public-holiday-on-the-occasion-of-tamu-lhosar-2026-12-30",
-      "kind": "announcement",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "H&H Builders to Host Home Construction Exhibition in Kathmandu",
-      "url": "https://www.sharesansar.com/newsdetail/hh-builders-to-host-home-construction-exhibition-in-kathmandu-2026-12-29",
-      "kind": "announcement",
-      "sentiment": "NEUTRAL"
+      "title": "Reminder! Last Trading Day to Secure Dividend of Nine Companies",
+      "url": "https://www.sharesansar.com/newsdetail/reminder-last-trading-day-to-secure-dividend-of-nine-companies-2026-12-31",
+      "kind": "news",
+      "sentiment": "POSITIVE"
     },
     {
       "title": "Nepal's beauty is rooted in the coexistence of diverse cultures: Vice President Yadav",
-      "url": "https://www.sharesansar.com/newsdetail/watch-live-video-of-nepal-investment-summit-2019-2nd-day",
+      "url": "https://www.sharesansar.com/newsdetail/nepals-beauty-is-rooted-in-the-coexistence-of-diverse-cultures-vice-president-yadav-2026-12-30",
       "kind": "news",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "Two Eye Care Centres Established in Bardiya with Support from Rotary Club of Rudramati",
       "url": "https://www.sharesansar.com/newsdetail/two-eye-care-centres-established-in-bardiya-with-support-from-rotary-club-of-rudramati-2026-12-30",
-      "kind": "news",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "VG Motors Appointed Official Importer of MAX POWER EV Chargers in Nepal",
-      "url": "https://www.sharesansar.com/newsdetail/vg-motors-appointed-official-importer-of-max-power-ev-chargers-in-nepal-2026-12-30",
-      "kind": "news",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Ministry of Finance Invites Applications for CDSC Chief Executive Officer",
-      "url": "https://www.sharesansar.com/newsdetail/ministry-of-finance-invites-applications-for-cdsc-chief-executive-officer-2026-12-30",
-      "kind": "news",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "RBBL Signs MoU to Disburse Collateral-Free Startup Loans",
-      "url": "https://www.sharesansar.com/newsdetail/rbbl-signs-mou-to-disburse-collateral-free-startup-loans-2026-12-30",
-      "kind": "news",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "No Need to Travel Home: Register Birth, Death, Marriage, and Divorce Where You Live",
-      "url": "https://www.sharesansar.com/newsdetail/no-need-to-travel-home-register-birth-death-marriage-and-divorce-where-you-live-2026-12-30",
-      "kind": "news",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Gold Price Falls by 3800 in Tola; Silver by 90",
-      "url": "https://www.sharesansar.com/newsdetail/gold-price-falls-by-3800-in-tola-silver-by-90-2026-12-30",
-      "kind": "news",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "NC Agro Tech Industries Limited Issuing IPO Shares to Locals of Nawalparasi District And Nepalese Employed Abroad From Poush 28",
-      "url": "https://www.sharesansar.com/newsdetail/nc-agro-tech-industries-limited-issuing-ipo-shares-to-locals-of-nawalparasi-district-and-nepalese-employed-abroad-from-poush-28-2026-12-30",
-      "kind": "news",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "NEPSE to Remain Closed Today, Govt Declares Public Holiday on The Occasion of Tamu Lhosar",
-      "url": "https://www.sharesansar.com/newsdetail/nepse-to-remain-closed-today-govt-declares-public-holiday-on-the-occasion-of-tamu-lhosar-2026-12-30",
-      "kind": "news",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "H&H Builders to Host Home Construction Exhibition in Kathmandu",
-      "url": "https://www.sharesansar.com/newsdetail/hh-builders-to-host-home-construction-exhibition-in-kathmandu-2026-12-29",
       "kind": "news",
       "sentiment": "NEUTRAL"
     }
